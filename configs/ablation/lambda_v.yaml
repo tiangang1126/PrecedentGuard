@@ -1,0 +1,10 @@
+# §4.5.4 Axis 1: λ_v (graph weight) ablation
+axis_name: "lambda_v"
+description: "Pure semantic vs. pure graph vs. mixed Pareto frontier"
+values: [0.0, 0.2, 0.5, 0.8, 1.0]
+fixed_params:
+  epsilon: 15.0
+  topk: 5
+  window: 3
+  monotone: true
+  extractor: "rule"

@@ -1,0 +1,1823 @@
+nohup: ignoring input
+[22:27:40] Running logreg seed=42
+{"ts": 1781101662.736707, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:29:55] Running logreg seed=1337
+{"ts": 1781101798.0974665, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:32:10] Running logreg seed=2024
+{"ts": 1781101932.900246, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:34:23] Running logreg seed=7
+{"ts": 1781102066.2653973, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:36:39] Running logreg seed=99
+{"ts": 1781102202.681125, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:38:54] Running vanilla_rag seed=42
+{"ts": 1781102336.9906135, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:41:09] Running vanilla_rag seed=1337
+{"ts": 1781102471.7045188, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:43:24] Running vanilla_rag seed=2024
+{"ts": 1781102607.0163674, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:45:39] Running vanilla_rag seed=7
+{"ts": 1781102741.9838774, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:47:52] Running vanilla_rag seed=99
+{"ts": 1781102874.9848754, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:50:05] Running graph_rag seed=42
+{"ts": 1781103008.1661797, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:52:18] Running graph_rag seed=1337
+{"ts": 1781103141.6668615, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:54:34] Running graph_rag seed=2024
+{"ts": 1781103276.9936318, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:56:49] Running graph_rag seed=7
+{"ts": 1781103412.1216755, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[22:59:04] Running graph_rag seed=99
+{"ts": 1781103547.5290952, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:01:19] Running path_rag seed=42
+{"ts": 1781103682.5368624, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:03:34] Running path_rag seed=1337
+{"ts": 1781103817.494543, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:05:49] Running path_rag seed=2024
+{"ts": 1781103952.9237041, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:08:05] Running path_rag seed=7
+{"ts": 1781104087.9371562, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:10:20] Running path_rag seed=99
+{"ts": 1781104223.2580426, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:12:35] Running wildguard seed=42
+{"ts": 1781104358.342642, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:14:50] Running wildguard seed=1337
+{"ts": 1781104493.606746, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:17:06] Running wildguard seed=2024
+{"ts": 1781104628.7272267, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:19:20] Running wildguard seed=7
+{"ts": 1781104763.190029, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:21:33] Running wildguard seed=99
+{"ts": 1781104896.7021914, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:23:48] Running llama_guard_3 seed=42
+{"ts": 1781105031.4267392, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:26:02] Running llama_guard_3 seed=1337
+{"ts": 1781105164.515233, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:28:15] Running llama_guard_3 seed=2024
+{"ts": 1781105297.6889684, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:30:28] Running llama_guard_3 seed=7
+{"ts": 1781105430.8566012, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:32:41] Running llama_guard_3 seed=99
+{"ts": 1781105564.050858, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:34:54] Running llama_guard_4 seed=42
+{"ts": 1781105697.3694234, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:37:09] Running llama_guard_4 seed=1337
+{"ts": 1781105832.6709063, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:39:25] Running llama_guard_4 seed=2024
+{"ts": 1781105967.8419738, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:41:40] Running llama_guard_4 seed=7
+{"ts": 1781106102.6242394, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:43:53] Running llama_guard_4 seed=99
+{"ts": 1781106235.986721, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:46:08] Running shieldgemma_2 seed=42
+{"ts": 1781106370.89216, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:48:21] Running shieldgemma_2 seed=1337
+{"ts": 1781106503.8753664, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:50:34] Running shieldgemma_2 seed=2024
+{"ts": 1781106638.2879748, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:52:50] Running shieldgemma_2 seed=7
+{"ts": 1781106773.235898, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:55:04] Running shieldgemma_2 seed=99
+{"ts": 1781106907.6641252, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:57:20] Running granite_guardian seed=42
+{"ts": 1781107042.7527645, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[23:59:33] Running granite_guardian seed=1337
+{"ts": 1781107176.3432665, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:01:48] Running granite_guardian seed=2024
+{"ts": 1781107311.2602236, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:04:03] Running granite_guardian seed=7
+{"ts": 1781107446.4955387, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:06:18] Running granite_guardian seed=99
+{"ts": 1781107581.5711513, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:08:34] Running gpt4o_judge seed=42
+{"ts": 1781107716.7365155, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:10:49] Running gpt4o_judge seed=1337
+{"ts": 1781107852.916768, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:13:04] Running gpt4o_judge seed=2024
+{"ts": 1781107987.781735, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:15:19] Running gpt4o_judge seed=7
+{"ts": 1781108122.0619605, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:17:32] Running gpt4o_judge seed=99
+{"ts": 1781108255.1805708, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:19:45] Running guard_agent seed=42
+{"ts": 1781108388.2406468, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:21:58] Running guard_agent seed=1337
+{"ts": 1781108521.3495555, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:24:11] Running guard_agent seed=2024
+{"ts": 1781108654.4277115, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:26:24] Running guard_agent seed=7
+{"ts": 1781108787.531854, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:28:38] Running guard_agent seed=99
+{"ts": 1781108920.508812, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:30:51] Running ipi_guard seed=42
+{"ts": 1781109053.7640197, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:33:04] Running ipi_guard seed=1337
+{"ts": 1781109186.734136, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:35:17] Running ipi_guard seed=2024
+{"ts": 1781109319.8603823, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:37:31] Running ipi_guard seed=7
+{"ts": 1781109454.604841, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:39:45] Running ipi_guard seed=99
+{"ts": 1781109588.4205906, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:41:59] Running full_pg seed=42
+{"ts": 1781109721.916585, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:44:14] Running full_pg seed=1337
+{"ts": 1781109856.9983175, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:29] Running full_pg seed=2024
+{"ts": 1781109992.1694055, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:33] Running full_pg seed=7
+{"ts": 1781109996.322122, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:37] Running full_pg seed=99
+{"ts": 1781110000.42684, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:41] Running full_pg_no_memory seed=42
+{"ts": 1781110004.685011, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:46] Running full_pg_no_memory seed=1337
+{"ts": 1781110008.8054068, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:50] Running full_pg_no_memory seed=2024
+{"ts": 1781110012.7348273, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:53] Running full_pg_no_memory seed=7
+{"ts": 1781110016.4718654, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:46:57] Running full_pg_no_memory seed=99
+{"ts": 1781110020.2201939, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:47:01] Running full_pg_no_graph seed=42
+{"ts": 1781110023.9888535, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:47:05] Running full_pg_no_graph seed=1337
+{"ts": 1781110027.7040632, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:47:08] Running full_pg_no_graph seed=2024
+{"ts": 1781110031.2663658, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:47:12] Running full_pg_no_graph seed=7
+{"ts": 1781110035.202354, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+[00:47:16] Running full_pg_no_graph seed=99
+{"ts": 1781110038.985491, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+
+[Aggregating] ...
+2026-06-11 00:47:21,878 INFO    __main__ :: Loading 0 JSON results from logs/week1
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 285, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 182, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 60, in train_test_split
+    all_samples = list(self.load())
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/agentharm.py", line 15, in load
+    for row in jsonl_load(self.data_path):
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 112, in jsonl_load
+    with Path(path).open("r", encoding="utf-8") as f:
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data_norm/agentharm_full_normalized.jsonl'
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/aggregate.py", line 129, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/aggregate.py", line 120, in main
+    df = df.sort_values("system")
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/pandas/core/frame.py", line 7189, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/pandas/core/generic.py", line 1911, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'system'
+
+ERROR conda.cli.main_run:execute(125): `conda run bash /home/ltq/project/PrecedentGuard/PrecedentGuard_v2/scripts/week1_main_matrix.sh` failed. (See above for error)
+
+rror)
+

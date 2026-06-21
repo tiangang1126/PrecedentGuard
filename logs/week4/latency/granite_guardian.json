@@ -1,0 +1,22 @@
+{
+  "system": "granite_guardian",
+  "hardware": "x86_64",
+  "seed": 42,
+  "config_summary": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "sample_text_mode": "default",
+    "lambda_v": 0.5,
+    "top_k": 5,
+    "epsilon": 15.0,
+    "monotone": true,
+    "window": 3
+  },
+  "n_queries": 1000,
+  "warmup": 100,
+  "p50_ms": 1763.5380225001427,
+  "p95_ms": 3255.2109578449745,
+  "p99_ms": 3374.6725527717354,
+  "mean_ms": 2053.560610638873,
+  "std_ms": 610.2627486645719,
+  "timestamp": 1781827579.8338687
+}

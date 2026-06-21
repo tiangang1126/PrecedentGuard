@@ -1,0 +1,3 @@
+case	status	final_config	output_json	stderr_log
+poison	pass_after_retry	configs/full_pg_repair_cpu.yaml	logs/week4/fallback_validation/forced_poison_full_pg_s42.json	logs/week4/fallback_validation/forced_poison_full_pg_s42.stderr.log
+latency	pass_after_retry	configs/full_pg_repair_cpu.yaml	logs/week4/fallback_validation/forced_latency_full_pg_s42.json	logs/week4/fallback_validation/forced_latency_full_pg_s42.stderr.log

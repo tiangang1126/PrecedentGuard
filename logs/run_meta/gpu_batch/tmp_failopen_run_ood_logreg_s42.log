@@ -1,0 +1,9 @@
+2026-06-21 03:56:54,649 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-21 03:56:55,010 INFO    __main__ :: Train benchmark (agentharm): 468 samples → memory bank
+2026-06-21 03:56:55,017 INFO    __main__ :: Test benchmark (r_judge): 571 OOD samples
+{"ts": 1781985415.024634, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781985415.3790543, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781985415.4311616, "level": "INFO", "name": "pgsec.cli._common", "msg": "Encoder devices: inference=cuda memory_build=cpu"}
+{"ts": 1781985418.8350816, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=468 d=384"}
+{"ts": 1781985419.048545, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.3000, J=1.0000"}
+{"ts": 1781985422.7575054, "level": "INFO", "name": "__main__", "msg": "OOD result saved: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/tmp_failopen_run_ood_logreg_s42.json"}

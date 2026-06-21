@@ -1,0 +1,10 @@
+{"ts": 1781963555.1447463, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781963556.930262, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781963556.930726, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781963556.9335198, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781963557.0093653, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781963557.077826, "level": "INFO", "name": "pgsec.cli._common", "msg": "Encoder devices: inference=cuda memory_build=cuda"}
+{"ts": 1781963557.259102, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 104.57it/s]
+{"ts": 1781963748.5997086, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[granite_guardian] Youden's J best τ=0.0700, J=0.5538"}
+{"ts": 1781963825.4164357, "level": "INFO", "name": "__main__", "msg": "Saved /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_granite_guardian_s1337.json | F1=0.7200 Recall=0.6923 FPR=0.1667 FNR=0.3077"}

@@ -1,0 +1,24 @@
+----------+
+
+===== DISK SNAPSHOT =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       7.3T  5.9T 1018G  86% /sda1
+
+===== GIT SNAPSHOT =====
+
+===== COMMAND =====
+while true; do
+    echo =====
+2026tя
+06я
+14ея
+яяея
+20:31:11
+CST
+=====
+    nvidia-smi -i 5 || nvidia-smi || true
+    echo
+    sleep 60
+done
+
+

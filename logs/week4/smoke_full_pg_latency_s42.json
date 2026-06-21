@@ -1,0 +1,22 @@
+{
+  "system": "full_pg",
+  "hardware": "NVIDIA_GeForce_RTX_4090",
+  "seed": 42,
+  "config_summary": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "sample_text_mode": "default",
+    "lambda_v": 0.5,
+    "top_k": 5,
+    "epsilon": 15.0,
+    "monotone": true,
+    "window": 1
+  },
+  "n_queries": 100,
+  "warmup": 20,
+  "p50_ms": 11.287852001260035,
+  "p95_ms": 11.667211214080453,
+  "p99_ms": 11.926063886494399,
+  "mean_ms": 11.297245619061869,
+  "std_ms": 0.5671667041012781,
+  "timestamp": 1781739771.3637319
+}

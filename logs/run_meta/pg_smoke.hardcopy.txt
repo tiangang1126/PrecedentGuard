@@ -1,0 +1,24 @@
+| Processes:
+          |
+|  GPU   GI   CI              PID   Type   Process name                        G
+PU Memory |
+|        ID   ID                                                               U
+sage      |
+|===============================================================================
+==========|
+|  No running processes found
+          |
++-------------------------------------------------------------------------------
+----------+
+
+===== DISK SNAPSHOT =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       7.3T  5.9T 1018G  86% /sda1
+
+===== GIT SNAPSHOT =====
+
+===== COMMAND =====
+python scripts/prepare_agentharm_data.py && bash scripts/week1_smoke_acceptance.
+sh
+
+

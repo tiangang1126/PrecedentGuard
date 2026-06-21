@@ -1,0 +1,2 @@
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_20260614_223400/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_20260614_223400/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_20260614_223400/llama_guard_3_s42.stderr.log

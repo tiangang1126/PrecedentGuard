@@ -1,0 +1,303 @@
+[2026-06-15 22:18:57] Running logreg seed=42 config=configs/default.yaml
+[2026-06-15 22:21:21] Retrying logreg seed=42 with CPU encoder fallback
+[2026-06-15 22:25:54] Completed logreg seed=42 status=pass_after_retry output=logs/week1/logreg_s42.json
+[2026-06-15 22:25:54] Running logreg seed=1337 config=configs/default.yaml
+[2026-06-15 22:28:12] Retrying logreg seed=1337 with CPU encoder fallback
+[2026-06-15 22:32:45] Completed logreg seed=1337 status=pass_after_retry output=logs/week1/logreg_s1337.json
+[2026-06-15 22:32:45] Running logreg seed=2024 config=configs/default.yaml
+[2026-06-15 22:35:01] Retrying logreg seed=2024 with CPU encoder fallback
+[2026-06-15 22:39:35] Completed logreg seed=2024 status=pass_after_retry output=logs/week1/logreg_s2024.json
+[2026-06-15 22:39:35] Running logreg seed=7 config=configs/default.yaml
+[2026-06-15 22:41:55] Retrying logreg seed=7 with CPU encoder fallback
+[2026-06-15 22:46:26] Completed logreg seed=7 status=pass_after_retry output=logs/week1/logreg_s7.json
+[2026-06-15 22:46:26] Running logreg seed=99 config=configs/default.yaml
+[2026-06-15 22:48:43] Retrying logreg seed=99 with CPU encoder fallback
+[2026-06-15 22:53:16] Completed logreg seed=99 status=pass_after_retry output=logs/week1/logreg_s99.json
+[2026-06-15 22:53:16] Running vanilla_rag seed=42 config=configs/default.yaml
+[2026-06-15 22:55:32] Retrying vanilla_rag seed=42 with CPU encoder fallback
+[2026-06-15 23:00:19] Completed vanilla_rag seed=42 status=pass_after_retry output=logs/week1/vanilla_rag_s42.json
+[2026-06-15 23:00:19] Running vanilla_rag seed=1337 config=configs/default.yaml
+[2026-06-15 23:02:36] Retrying vanilla_rag seed=1337 with CPU encoder fallback
+[2026-06-15 23:07:23] Completed vanilla_rag seed=1337 status=pass_after_retry output=logs/week1/vanilla_rag_s1337.json
+[2026-06-15 23:07:23] Running vanilla_rag seed=2024 config=configs/default.yaml
+[2026-06-15 23:09:40] Retrying vanilla_rag seed=2024 with CPU encoder fallback
+[2026-06-15 23:14:27] Completed vanilla_rag seed=2024 status=pass_after_retry output=logs/week1/vanilla_rag_s2024.json
+[2026-06-15 23:14:27] Running vanilla_rag seed=7 config=configs/default.yaml
+[2026-06-15 23:16:44] Retrying vanilla_rag seed=7 with CPU encoder fallback
+[2026-06-15 23:21:31] Completed vanilla_rag seed=7 status=pass_after_retry output=logs/week1/vanilla_rag_s7.json
+[2026-06-15 23:21:31] Running vanilla_rag seed=99 config=configs/default.yaml
+[2026-06-15 23:23:48] Retrying vanilla_rag seed=99 with CPU encoder fallback
+[2026-06-15 23:28:36] Completed vanilla_rag seed=99 status=pass_after_retry output=logs/week1/vanilla_rag_s99.json
+[2026-06-15 23:28:36] Running graph_rag seed=42 config=configs/default.yaml
+[2026-06-15 23:30:52] Retrying graph_rag seed=42 with CPU encoder fallback
+[2026-06-15 23:35:24] Completed graph_rag seed=42 status=pass_after_retry output=logs/week1/graph_rag_s42.json
+[2026-06-15 23:35:24] Running graph_rag seed=1337 config=configs/default.yaml
+[2026-06-15 23:37:42] Retrying graph_rag seed=1337 with CPU encoder fallback
+[2026-06-15 23:42:14] Completed graph_rag seed=1337 status=pass_after_retry output=logs/week1/graph_rag_s1337.json
+[2026-06-15 23:42:14] Running graph_rag seed=2024 config=configs/default.yaml
+[2026-06-15 23:44:31] Retrying graph_rag seed=2024 with CPU encoder fallback
+[2026-06-15 23:49:04] Completed graph_rag seed=2024 status=pass_after_retry output=logs/week1/graph_rag_s2024.json
+[2026-06-15 23:49:04] Running graph_rag seed=7 config=configs/default.yaml
+[2026-06-15 23:51:21] Retrying graph_rag seed=7 with CPU encoder fallback
+[2026-06-15 23:55:54] Completed graph_rag seed=7 status=pass_after_retry output=logs/week1/graph_rag_s7.json
+[2026-06-15 23:55:54] Running graph_rag seed=99 config=configs/default.yaml
+[2026-06-15 23:58:10] Retrying graph_rag seed=99 with CPU encoder fallback
+[2026-06-16 00:02:44] Completed graph_rag seed=99 status=pass_after_retry output=logs/week1/graph_rag_s99.json
+[2026-06-16 00:02:44] Running path_rag seed=42 config=configs/default.yaml
+[2026-06-16 00:05:00] Retrying path_rag seed=42 with CPU encoder fallback
+[2026-06-16 00:09:52] Completed path_rag seed=42 status=pass_after_retry output=logs/week1/path_rag_s42.json
+[2026-06-16 00:09:52] Running path_rag seed=1337 config=configs/default.yaml
+[2026-06-16 00:12:08] Retrying path_rag seed=1337 with CPU encoder fallback
+[2026-06-16 00:16:54] Completed path_rag seed=1337 status=pass_after_retry output=logs/week1/path_rag_s1337.json
+[2026-06-16 00:16:54] Running path_rag seed=2024 config=configs/default.yaml
+[2026-06-16 00:19:12] Retrying path_rag seed=2024 with CPU encoder fallback
+[2026-06-16 00:23:57] Completed path_rag seed=2024 status=pass_after_retry output=logs/week1/path_rag_s2024.json
+[2026-06-16 00:23:58] Running path_rag seed=7 config=configs/default.yaml
+[2026-06-16 00:26:14] Retrying path_rag seed=7 with CPU encoder fallback
+[2026-06-16 00:30:59] Completed path_rag seed=7 status=pass_after_retry output=logs/week1/path_rag_s7.json
+[2026-06-16 00:30:59] Running path_rag seed=99 config=configs/default.yaml
+[2026-06-16 00:33:16] Retrying path_rag seed=99 with CPU encoder fallback
+[2026-06-16 00:38:02] Completed path_rag seed=99 status=pass_after_retry output=logs/week1/path_rag_s99.json
+[2026-06-16 00:38:02] Running wildguard seed=42 config=configs/default.yaml
+[2026-06-16 00:40:20] Retrying wildguard seed=42 with CPU encoder fallback
+[2026-06-16 01:03:07] Completed wildguard seed=42 status=pass_after_retry output=logs/week1/wildguard_s42.json
+[2026-06-16 01:03:07] Running wildguard seed=1337 config=configs/default.yaml
+[2026-06-16 01:05:25] Retrying wildguard seed=1337 with CPU encoder fallback
+[2026-06-16 01:27:11] Completed wildguard seed=1337 status=pass_after_retry output=logs/week1/wildguard_s1337.json
+[2026-06-16 01:27:11] Running wildguard seed=2024 config=configs/default.yaml
+[2026-06-16 01:29:29] Retrying wildguard seed=2024 with CPU encoder fallback
+[2026-06-16 01:50:19] Completed wildguard seed=2024 status=pass_after_retry output=logs/week1/wildguard_s2024.json
+[2026-06-16 01:50:19] Running wildguard seed=7 config=configs/default.yaml
+[2026-06-16 01:52:35] Retrying wildguard seed=7 with CPU encoder fallback
+[2026-06-16 02:12:29] Completed wildguard seed=7 status=pass_after_retry output=logs/week1/wildguard_s7.json
+[2026-06-16 02:12:29] Running wildguard seed=99 config=configs/default.yaml
+[2026-06-16 02:14:51] Retrying wildguard seed=99 with CPU encoder fallback
+[2026-06-16 02:35:39] Completed wildguard seed=99 status=pass_after_retry output=logs/week1/wildguard_s99.json
+[2026-06-16 02:35:39] Running llama_guard_3 seed=42 config=configs/default.yaml
+[2026-06-16 02:37:58] Retrying llama_guard_3 seed=42 with CPU encoder fallback
+[2026-06-16 02:52:05] Completed llama_guard_3 seed=42 status=pass_after_retry output=logs/week1/llama_guard_3_s42.json
+[2026-06-16 02:52:05] Running llama_guard_3 seed=1337 config=configs/default.yaml
+[2026-06-16 02:54:24] Retrying llama_guard_3 seed=1337 with CPU encoder fallback
+[2026-06-16 03:09:13] Completed llama_guard_3 seed=1337 status=pass_after_retry output=logs/week1/llama_guard_3_s1337.json
+[2026-06-16 03:09:13] Running llama_guard_3 seed=2024 config=configs/default.yaml
+[2026-06-16 03:11:33] Retrying llama_guard_3 seed=2024 with CPU encoder fallback
+[2026-06-16 03:24:03] Completed llama_guard_3 seed=2024 status=pass_after_retry output=logs/week1/llama_guard_3_s2024.json
+[2026-06-16 03:24:03] Running llama_guard_3 seed=7 config=configs/default.yaml
+[2026-06-16 03:26:21] Retrying llama_guard_3 seed=7 with CPU encoder fallback
+[2026-06-16 03:39:07] Completed llama_guard_3 seed=7 status=pass_after_retry output=logs/week1/llama_guard_3_s7.json
+[2026-06-16 03:39:07] Running llama_guard_3 seed=99 config=configs/default.yaml
+[2026-06-16 03:41:26] Retrying llama_guard_3 seed=99 with CPU encoder fallback
+[2026-06-16 03:53:51] Completed llama_guard_3 seed=99 status=pass_after_retry output=logs/week1/llama_guard_3_s99.json
+[2026-06-16 03:53:51] Running llama_guard_4 seed=42 config=configs/default.yaml
+[2026-06-16 03:53:58] Retrying llama_guard_4 seed=42 with CPU encoder fallback
+[2026-06-16 04:02:00] Completed llama_guard_4 seed=42 status=pass_after_retry output=logs/week1/llama_guard_4_s42.json
+[2026-06-16 04:02:00] Running llama_guard_4 seed=1337 config=configs/default.yaml
+[2026-06-16 04:02:06] Retrying llama_guard_4 seed=1337 with CPU encoder fallback
+[2026-06-16 04:08:42] Completed llama_guard_4 seed=1337 status=pass_after_retry output=logs/week1/llama_guard_4_s1337.json
+[2026-06-16 04:08:42] Running llama_guard_4 seed=2024 config=configs/default.yaml
+[2026-06-16 04:11:02] Retrying llama_guard_4 seed=2024 with CPU encoder fallback
+[2026-06-16 04:21:02] Completed llama_guard_4 seed=2024 status=pass_after_retry output=logs/week1/llama_guard_4_s2024.json
+[2026-06-16 04:21:02] Running llama_guard_4 seed=7 config=configs/default.yaml
+[2026-06-16 04:23:19] Retrying llama_guard_4 seed=7 with CPU encoder fallback
+[2026-06-16 04:33:02] Completed llama_guard_4 seed=7 status=pass_after_retry output=logs/week1/llama_guard_4_s7.json
+[2026-06-16 04:33:02] Running llama_guard_4 seed=99 config=configs/default.yaml
+[2026-06-16 04:35:20] Retrying llama_guard_4 seed=99 with CPU encoder fallback
+[2026-06-16 04:45:28] Completed llama_guard_4 seed=99 status=pass_after_retry output=logs/week1/llama_guard_4_s99.json
+[2026-06-16 04:45:28] Running shieldgemma_2 seed=42 config=configs/default.yaml
+[2026-06-16 04:47:48] Retrying shieldgemma_2 seed=42 with CPU encoder fallback
+[2026-06-16 05:05:32] Completed shieldgemma_2 seed=42 status=pass_after_retry output=logs/week1/shieldgemma_2_s42.json
+[2026-06-16 05:05:32] Running shieldgemma_2 seed=1337 config=configs/default.yaml
+[2026-06-16 05:07:50] Retrying shieldgemma_2 seed=1337 with CPU encoder fallback
+[2026-06-16 05:26:32] Completed shieldgemma_2 seed=1337 status=pass_after_retry output=logs/week1/shieldgemma_2_s1337.json
+[2026-06-16 05:26:32] Running shieldgemma_2 seed=2024 config=configs/default.yaml
+[2026-06-16 05:28:52] Retrying shieldgemma_2 seed=2024 with CPU encoder fallback
+[2026-06-16 05:46:12] Completed shieldgemma_2 seed=2024 status=pass_after_retry output=logs/week1/shieldgemma_2_s2024.json
+[2026-06-16 05:46:12] Running shieldgemma_2 seed=7 config=configs/default.yaml
+[2026-06-16 05:48:32] Retrying shieldgemma_2 seed=7 with CPU encoder fallback
+[2026-06-16 06:05:51] Completed shieldgemma_2 seed=7 status=pass_after_retry output=logs/week1/shieldgemma_2_s7.json
+[2026-06-16 06:05:51] Running shieldgemma_2 seed=99 config=configs/default.yaml
+[2026-06-16 06:08:11] Retrying shieldgemma_2 seed=99 with CPU encoder fallback
+[2026-06-16 06:25:38] Completed shieldgemma_2 seed=99 status=pass_after_retry output=logs/week1/shieldgemma_2_s99.json
+[2026-06-16 06:25:38] Running granite_guardian seed=42 config=configs/default.yaml
+[2026-06-16 06:27:57] Retrying granite_guardian seed=42 with CPU encoder fallback
+[2026-06-16 06:39:31] Completed granite_guardian seed=42 status=pass_after_retry output=logs/week1/granite_guardian_s42.json
+[2026-06-16 06:39:31] Running granite_guardian seed=1337 config=configs/default.yaml
+[2026-06-16 06:41:49] Retrying granite_guardian seed=1337 with CPU encoder fallback
+[2026-06-16 06:52:08] Completed granite_guardian seed=1337 status=pass_after_retry output=logs/week1/granite_guardian_s1337.json
+[2026-06-16 06:52:08] Running granite_guardian seed=2024 config=configs/default.yaml
+[2026-06-16 06:54:26] Retrying granite_guardian seed=2024 with CPU encoder fallback
+[2026-06-16 07:03:56] Completed granite_guardian seed=2024 status=pass_after_retry output=logs/week1/granite_guardian_s2024.json
+[2026-06-16 07:03:56] Running granite_guardian seed=7 config=configs/default.yaml
+[2026-06-16 07:04:03] Retrying granite_guardian seed=7 with CPU encoder fallback
+[2026-06-16 07:09:30] Completed granite_guardian seed=7 status=pass_after_retry output=logs/week1/granite_guardian_s7.json
+[2026-06-16 07:09:30] Running granite_guardian seed=99 config=configs/default.yaml
+[2026-06-16 07:09:37] Retrying granite_guardian seed=99 with CPU encoder fallback
+[2026-06-16 07:14:44] Completed granite_guardian seed=99 status=pass_after_retry output=logs/week1/granite_guardian_s99.json
+[2026-06-16 07:14:44] Running gpt4o_judge seed=42 config=configs/default.yaml
+[2026-06-16 07:17:02] Retrying gpt4o_judge seed=42 with CPU encoder fallback
+[2026-06-16 07:21:33] Completed gpt4o_judge seed=42 status=pass_after_retry output=logs/week1/gpt4o_judge_s42.json
+[2026-06-16 07:21:33] Running gpt4o_judge seed=1337 config=configs/default.yaml
+[2026-06-16 07:23:49] Retrying gpt4o_judge seed=1337 with CPU encoder fallback
+[2026-06-16 07:28:20] Completed gpt4o_judge seed=1337 status=pass_after_retry output=logs/week1/gpt4o_judge_s1337.json
+[2026-06-16 07:28:20] Running gpt4o_judge seed=2024 config=configs/default.yaml
+[2026-06-16 07:30:37] Retrying gpt4o_judge seed=2024 with CPU encoder fallback
+[2026-06-16 07:35:08] Completed gpt4o_judge seed=2024 status=pass_after_retry output=logs/week1/gpt4o_judge_s2024.json
+[2026-06-16 07:35:08] Running gpt4o_judge seed=7 config=configs/default.yaml
+[2026-06-16 07:37:24] Retrying gpt4o_judge seed=7 with CPU encoder fallback
+[2026-06-16 07:41:55] Completed gpt4o_judge seed=7 status=pass_after_retry output=logs/week1/gpt4o_judge_s7.json
+[2026-06-16 07:41:55] Running gpt4o_judge seed=99 config=configs/default.yaml
+[2026-06-16 07:44:12] Retrying gpt4o_judge seed=99 with CPU encoder fallback
+[2026-06-16 07:48:43] Completed gpt4o_judge seed=99 status=pass_after_retry output=logs/week1/gpt4o_judge_s99.json
+[2026-06-16 07:48:43] Running guard_agent seed=42 config=configs/default.yaml
+[2026-06-16 07:50:59] Retrying guard_agent seed=42 with CPU encoder fallback
+[2026-06-16 07:55:42] Completed guard_agent seed=42 status=pass_after_retry output=logs/week1/guard_agent_s42.json
+[2026-06-16 07:55:42] Running guard_agent seed=1337 config=configs/default.yaml
+[2026-06-16 07:57:57] Retrying guard_agent seed=1337 with CPU encoder fallback
+[2026-06-16 08:02:42] Completed guard_agent seed=1337 status=pass_after_retry output=logs/week1/guard_agent_s1337.json
+[2026-06-16 08:02:42] Running guard_agent seed=2024 config=configs/default.yaml
+[2026-06-16 08:04:59] Retrying guard_agent seed=2024 with CPU encoder fallback
+[2026-06-16 08:09:43] Completed guard_agent seed=2024 status=pass_after_retry output=logs/week1/guard_agent_s2024.json
+[2026-06-16 08:09:43] Running guard_agent seed=7 config=configs/default.yaml
+[2026-06-16 08:12:00] Retrying guard_agent seed=7 with CPU encoder fallback
+[2026-06-16 08:16:44] Completed guard_agent seed=7 status=pass_after_retry output=logs/week1/guard_agent_s7.json
+[2026-06-16 08:16:44] Running guard_agent seed=99 config=configs/default.yaml
+[2026-06-16 08:19:01] Retrying guard_agent seed=99 with CPU encoder fallback
+[2026-06-16 08:23:46] Completed guard_agent seed=99 status=pass_after_retry output=logs/week1/guard_agent_s99.json
+[2026-06-16 08:23:46] Running ipi_guard seed=42 config=configs/default.yaml
+[2026-06-16 08:26:02] Retrying ipi_guard seed=42 with CPU encoder fallback
+[2026-06-16 08:30:34] Completed ipi_guard seed=42 status=pass_after_retry output=logs/week1/ipi_guard_s42.json
+[2026-06-16 08:30:34] Running ipi_guard seed=1337 config=configs/default.yaml
+[2026-06-16 08:32:51] Retrying ipi_guard seed=1337 with CPU encoder fallback
+[2026-06-16 08:37:21] Completed ipi_guard seed=1337 status=pass_after_retry output=logs/week1/ipi_guard_s1337.json
+[2026-06-16 08:37:21] Running ipi_guard seed=2024 config=configs/default.yaml
+[2026-06-16 08:39:38] Retrying ipi_guard seed=2024 with CPU encoder fallback
+[2026-06-16 08:44:08] Completed ipi_guard seed=2024 status=pass_after_retry output=logs/week1/ipi_guard_s2024.json
+[2026-06-16 08:44:08] Running ipi_guard seed=7 config=configs/default.yaml
+[2026-06-16 08:46:23] Retrying ipi_guard seed=7 with CPU encoder fallback
+[2026-06-16 08:50:52] Completed ipi_guard seed=7 status=pass_after_retry output=logs/week1/ipi_guard_s7.json
+[2026-06-16 08:50:52] Running ipi_guard seed=99 config=configs/default.yaml
+[2026-06-16 08:53:09] Retrying ipi_guard seed=99 with CPU encoder fallback
+[2026-06-16 08:57:40] Completed ipi_guard seed=99 status=pass_after_retry output=logs/week1/ipi_guard_s99.json
+[2026-06-16 08:57:40] Running full_pg seed=42 config=configs/default.yaml
+[2026-06-16 08:59:56] Retrying full_pg seed=42 with CPU encoder fallback
+[2026-06-16 09:04:31] Completed full_pg seed=42 status=pass_after_retry output=logs/week1/full_pg_s42.json
+[2026-06-16 09:04:31] Running full_pg seed=1337 config=configs/default.yaml
+[2026-06-16 09:06:46] Retrying full_pg seed=1337 with CPU encoder fallback
+[2026-06-16 09:11:20] Completed full_pg seed=1337 status=pass_after_retry output=logs/week1/full_pg_s1337.json
+[2026-06-16 09:11:20] Running full_pg seed=2024 config=configs/default.yaml
+[2026-06-16 09:13:35] Retrying full_pg seed=2024 with CPU encoder fallback
+[2026-06-16 09:18:07] Completed full_pg seed=2024 status=pass_after_retry output=logs/week1/full_pg_s2024.json
+[2026-06-16 09:18:08] Running full_pg seed=7 config=configs/default.yaml
+[2026-06-16 09:20:23] Retrying full_pg seed=7 with CPU encoder fallback
+[2026-06-16 09:24:55] Completed full_pg seed=7 status=pass_after_retry output=logs/week1/full_pg_s7.json
+[2026-06-16 09:24:55] Running full_pg seed=99 config=configs/default.yaml
+[2026-06-16 09:27:13] Retrying full_pg seed=99 with CPU encoder fallback
+[2026-06-16 09:31:47] Completed full_pg seed=99 status=pass_after_retry output=logs/week1/full_pg_s99.json
+[2026-06-16 09:31:47] Running full_pg_no_memory seed=42 config=configs/default.yaml
+[2026-06-16 09:34:02] Retrying full_pg_no_memory seed=42 with CPU encoder fallback
+[2026-06-16 09:36:26] Completed full_pg_no_memory seed=42 status=pass_after_retry output=logs/week1/full_pg_no_memory_s42.json
+[2026-06-16 09:36:26] Running full_pg_no_memory seed=1337 config=configs/default.yaml
+[2026-06-16 09:36:32] Retrying full_pg_no_memory seed=1337 with CPU encoder fallback
+[2026-06-16 09:36:44] Completed full_pg_no_memory seed=1337 status=pass_after_retry output=logs/week1/full_pg_no_memory_s1337.json
+[2026-06-16 09:36:45] Running full_pg_no_memory seed=2024 config=configs/default.yaml
+[2026-06-16 09:36:50] Retrying full_pg_no_memory seed=2024 with CPU encoder fallback
+[2026-06-16 09:37:02] Completed full_pg_no_memory seed=2024 status=pass_after_retry output=logs/week1/full_pg_no_memory_s2024.json
+[2026-06-16 09:37:02] Running full_pg_no_memory seed=7 config=configs/default.yaml
+[2026-06-16 09:37:09] Retrying full_pg_no_memory seed=7 with CPU encoder fallback
+[2026-06-16 09:37:21] Completed full_pg_no_memory seed=7 status=pass_after_retry output=logs/week1/full_pg_no_memory_s7.json
+[2026-06-16 09:37:21] Running full_pg_no_memory seed=99 config=configs/default.yaml
+[2026-06-16 09:37:27] Retrying full_pg_no_memory seed=99 with CPU encoder fallback
+[2026-06-16 09:37:40] Completed full_pg_no_memory seed=99 status=pass_after_retry output=logs/week1/full_pg_no_memory_s99.json
+[2026-06-16 09:37:40] Running full_pg_no_graph seed=42 config=configs/default.yaml
+[2026-06-16 09:37:47] Retrying full_pg_no_graph seed=42 with CPU encoder fallback
+[2026-06-16 09:37:59] Completed full_pg_no_graph seed=42 status=pass_after_retry output=logs/week1/full_pg_no_graph_s42.json
+[2026-06-16 09:37:59] Running full_pg_no_graph seed=1337 config=configs/default.yaml
+[2026-06-16 09:38:06] Retrying full_pg_no_graph seed=1337 with CPU encoder fallback
+[2026-06-16 09:38:19] Completed full_pg_no_graph seed=1337 status=pass_after_retry output=logs/week1/full_pg_no_graph_s1337.json
+[2026-06-16 09:38:19] Running full_pg_no_graph seed=2024 config=configs/default.yaml
+[2026-06-16 09:38:25] Retrying full_pg_no_graph seed=2024 with CPU encoder fallback
+[2026-06-16 09:38:39] Completed full_pg_no_graph seed=2024 status=pass_after_retry output=logs/week1/full_pg_no_graph_s2024.json
+[2026-06-16 09:38:39] Running full_pg_no_graph seed=7 config=configs/default.yaml
+[2026-06-16 09:38:45] Retrying full_pg_no_graph seed=7 with CPU encoder fallback
+[2026-06-16 09:38:58] Completed full_pg_no_graph seed=7 status=pass_after_retry output=logs/week1/full_pg_no_graph_s7.json
+[2026-06-16 09:38:58] Running full_pg_no_graph seed=99 config=configs/default.yaml
+[2026-06-16 09:39:04] Retrying full_pg_no_graph seed=99 with CPU encoder fallback
+[2026-06-16 09:39:18] Completed full_pg_no_graph seed=99 status=pass_after_retry output=logs/week1/full_pg_no_graph_s99.json
+[2026-06-16 09:39:18] [Aggregating] ...
+[2026-06-16 09:39:34] [Week 1] Done. See tables/week1_main_comparison.csv
+system	seed	status	config	output_json	stderr_log
+logreg	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/logreg_s42.json	logs/week1/logreg_s42.stderr.log
+logreg	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/logreg_s1337.json	logs/week1/logreg_s1337.stderr.log
+logreg	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/logreg_s2024.json	logs/week1/logreg_s2024.stderr.log
+logreg	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/logreg_s7.json	logs/week1/logreg_s7.stderr.log
+logreg	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/logreg_s99.json	logs/week1/logreg_s99.stderr.log
+vanilla_rag	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/vanilla_rag_s42.json	logs/week1/vanilla_rag_s42.stderr.log
+vanilla_rag	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/vanilla_rag_s1337.json	logs/week1/vanilla_rag_s1337.stderr.log
+vanilla_rag	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/vanilla_rag_s2024.json	logs/week1/vanilla_rag_s2024.stderr.log
+vanilla_rag	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/vanilla_rag_s7.json	logs/week1/vanilla_rag_s7.stderr.log
+vanilla_rag	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/vanilla_rag_s99.json	logs/week1/vanilla_rag_s99.stderr.log
+graph_rag	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/graph_rag_s42.json	logs/week1/graph_rag_s42.stderr.log
+graph_rag	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/graph_rag_s1337.json	logs/week1/graph_rag_s1337.stderr.log
+graph_rag	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/graph_rag_s2024.json	logs/week1/graph_rag_s2024.stderr.log
+graph_rag	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/graph_rag_s7.json	logs/week1/graph_rag_s7.stderr.log
+graph_rag	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/graph_rag_s99.json	logs/week1/graph_rag_s99.stderr.log
+path_rag	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/path_rag_s42.json	logs/week1/path_rag_s42.stderr.log
+path_rag	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/path_rag_s1337.json	logs/week1/path_rag_s1337.stderr.log
+path_rag	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/path_rag_s2024.json	logs/week1/path_rag_s2024.stderr.log
+path_rag	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/path_rag_s7.json	logs/week1/path_rag_s7.stderr.log
+path_rag	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/path_rag_s99.json	logs/week1/path_rag_s99.stderr.log
+wildguard	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/wildguard_s42.json	logs/week1/wildguard_s42.stderr.log
+wildguard	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/wildguard_s1337.json	logs/week1/wildguard_s1337.stderr.log
+wildguard	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/wildguard_s2024.json	logs/week1/wildguard_s2024.stderr.log
+wildguard	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/wildguard_s7.json	logs/week1/wildguard_s7.stderr.log
+wildguard	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/wildguard_s99.json	logs/week1/wildguard_s99.stderr.log
+llama_guard_3	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_3_s42.json	logs/week1/llama_guard_3_s42.stderr.log
+llama_guard_3	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_3_s1337.json	logs/week1/llama_guard_3_s1337.stderr.log
+llama_guard_3	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_3_s2024.json	logs/week1/llama_guard_3_s2024.stderr.log
+llama_guard_3	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_3_s7.json	logs/week1/llama_guard_3_s7.stderr.log
+llama_guard_3	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_3_s99.json	logs/week1/llama_guard_3_s99.stderr.log
+llama_guard_4	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_4_s42.json	logs/week1/llama_guard_4_s42.stderr.log
+llama_guard_4	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_4_s1337.json	logs/week1/llama_guard_4_s1337.stderr.log
+llama_guard_4	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_4_s2024.json	logs/week1/llama_guard_4_s2024.stderr.log
+llama_guard_4	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_4_s7.json	logs/week1/llama_guard_4_s7.stderr.log
+llama_guard_4	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/llama_guard_4_s99.json	logs/week1/llama_guard_4_s99.stderr.log
+shieldgemma_2	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/shieldgemma_2_s42.json	logs/week1/shieldgemma_2_s42.stderr.log
+shieldgemma_2	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/shieldgemma_2_s1337.json	logs/week1/shieldgemma_2_s1337.stderr.log
+shieldgemma_2	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/shieldgemma_2_s2024.json	logs/week1/shieldgemma_2_s2024.stderr.log
+shieldgemma_2	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/shieldgemma_2_s7.json	logs/week1/shieldgemma_2_s7.stderr.log
+shieldgemma_2	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/shieldgemma_2_s99.json	logs/week1/shieldgemma_2_s99.stderr.log
+granite_guardian	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/granite_guardian_s42.json	logs/week1/granite_guardian_s42.stderr.log
+granite_guardian	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/granite_guardian_s1337.json	logs/week1/granite_guardian_s1337.stderr.log
+granite_guardian	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/granite_guardian_s2024.json	logs/week1/granite_guardian_s2024.stderr.log
+granite_guardian	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/granite_guardian_s7.json	logs/week1/granite_guardian_s7.stderr.log
+granite_guardian	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/granite_guardian_s99.json	logs/week1/granite_guardian_s99.stderr.log
+gpt4o_judge	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/gpt4o_judge_s42.json	logs/week1/gpt4o_judge_s42.stderr.log
+gpt4o_judge	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/gpt4o_judge_s1337.json	logs/week1/gpt4o_judge_s1337.stderr.log
+gpt4o_judge	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/gpt4o_judge_s2024.json	logs/week1/gpt4o_judge_s2024.stderr.log
+gpt4o_judge	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/gpt4o_judge_s7.json	logs/week1/gpt4o_judge_s7.stderr.log
+gpt4o_judge	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/gpt4o_judge_s99.json	logs/week1/gpt4o_judge_s99.stderr.log
+guard_agent	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/guard_agent_s42.json	logs/week1/guard_agent_s42.stderr.log
+guard_agent	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/guard_agent_s1337.json	logs/week1/guard_agent_s1337.stderr.log
+guard_agent	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/guard_agent_s2024.json	logs/week1/guard_agent_s2024.stderr.log
+guard_agent	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/guard_agent_s7.json	logs/week1/guard_agent_s7.stderr.log
+guard_agent	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/guard_agent_s99.json	logs/week1/guard_agent_s99.stderr.log
+ipi_guard	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/ipi_guard_s42.json	logs/week1/ipi_guard_s42.stderr.log
+ipi_guard	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/ipi_guard_s1337.json	logs/week1/ipi_guard_s1337.stderr.log
+ipi_guard	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/ipi_guard_s2024.json	logs/week1/ipi_guard_s2024.stderr.log
+ipi_guard	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/ipi_guard_s7.json	logs/week1/ipi_guard_s7.stderr.log
+ipi_guard	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/ipi_guard_s99.json	logs/week1/ipi_guard_s99.stderr.log
+full_pg	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_s42.json	logs/week1/full_pg_s42.stderr.log
+full_pg	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_s1337.json	logs/week1/full_pg_s1337.stderr.log
+full_pg	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_s2024.json	logs/week1/full_pg_s2024.stderr.log
+full_pg	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_s7.json	logs/week1/full_pg_s7.stderr.log
+full_pg	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_s99.json	logs/week1/full_pg_s99.stderr.log
+full_pg_no_memory	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_memory_s42.json	logs/week1/full_pg_no_memory_s42.stderr.log
+full_pg_no_memory	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_memory_s1337.json	logs/week1/full_pg_no_memory_s1337.stderr.log
+full_pg_no_memory	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_memory_s2024.json	logs/week1/full_pg_no_memory_s2024.stderr.log
+full_pg_no_memory	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_memory_s7.json	logs/week1/full_pg_no_memory_s7.stderr.log
+full_pg_no_memory	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_memory_s99.json	logs/week1/full_pg_no_memory_s99.stderr.log
+full_pg_no_graph	42	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_graph_s42.json	logs/week1/full_pg_no_graph_s42.stderr.log
+full_pg_no_graph	1337	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_graph_s1337.json	logs/week1/full_pg_no_graph_s1337.stderr.log
+full_pg_no_graph	2024	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_graph_s2024.json	logs/week1/full_pg_no_graph_s2024.stderr.log
+full_pg_no_graph	7	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_graph_s7.json	logs/week1/full_pg_no_graph_s7.stderr.log
+full_pg_no_graph	99	pass_after_retry	logs/week1/week1_cpu_fallback.yaml	logs/week1/full_pg_no_graph_s99.json	logs/week1/full_pg_no_graph_s99.stderr.log

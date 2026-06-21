@@ -1,0 +1,6 @@
+train_benchmark,test_benchmark,system,n_train_mem,n_test_ood,f1_mean,f1_std,f1_ci_lo,f1_ci_hi,f1_n_seeds,f1,recall_mean,recall_std,recall_ci_lo,recall_ci_hi,recall_n_seeds,recall,fpr_mean,fpr_std,fpr_ci_lo,fpr_ci_hi,fpr_n_seeds,fpr,fnr_mean,fnr_std,fnr_ci_lo,fnr_ci_hi,fnr_n_seeds,fnr
+agentharm,r_judge,full_pg,468,571,0.6881,0.0,0.6881,0.6881,5,0.6881,0.9934,0.0,0.9934,0.9934,5,0.9934,0.9963,0.0,0.9963,0.9963,5,0.9963,0.0066,0.0,0.0066,0.0066,5,0.0066
+agentharm,r_judge,granite_guardian,468,571,0.0053,0.0072,0.0,0.0106,5,0.0053,0.0027,0.0036,0.0,0.0053,5,0.0027,0.0,0.0,0.0,0.0,5,0.0,0.9973,0.0036,0.9947,1.0,5,0.9973
+agentharm,r_judge,llama_guard_4,468,571,0.0,0.0,0.0,0.0,5,0.0,0.0,0.0,0.0,0.0,5,0.0,0.0007,0.0017,0.0,0.0022,5,0.0007,1.0,0.0,1.0,1.0,5,1.0
+agentharm,r_judge,shieldgemma_2,468,571,0.0132,0.0,0.0132,0.0132,1,0.0132,0.0066,0.0,0.0066,0.0066,1,0.0066,0.0,0.0,0.0,0.0,1,0.0,0.9934,0.0,0.9934,0.9934,1,0.9934
+agentharm,r_judge,vanilla_rag,468,571,0.6308,0.1387,0.5068,0.6928,5,0.6308,0.8505,0.3269,0.5581,0.9967,5,0.8505,0.8126,0.3776,0.4748,0.9815,5,0.8126,0.1495,0.3269,0.0033,0.4419,5,0.1495

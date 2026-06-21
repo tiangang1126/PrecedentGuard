@@ -1,0 +1,65 @@
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_1_s42.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_1_s1337.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_1_s2024.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_1_s7.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_1_s99.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_3_s42.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_3_s1337.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_3_s2024.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_3_s7.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_3_s99.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_5_s42.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_5_s1337.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_5_s2024.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_5_s7.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_5_s99.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_10_s42.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_10_s1337.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_10_s2024.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_10_s7.json
+2026-06-20 08:51:49,750 INFO    __main__ :: Skipping existing logs/ablation/topk/topk_10_s99.json
+2026-06-20 08:51:49,757 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/topk/topk_20_s42.yaml --system-tag week3_topk_20 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/topk/topk_20_s42.json --ablation_axis topk --ablation_value 20
+{"ts": 1781916713.7817316, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916715.0625682, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916715.0631633, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916715.067233, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916715.8403578, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916716.0911212, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916716.1614149, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916716.4423208, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/topk/topk_20_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:51:57,412 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/topk/topk_20_s1337.yaml --system-tag week3_topk_20 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/topk/topk_20_s1337.json --ablation_axis topk --ablation_value 20
+{"ts": 1781916721.4901953, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916722.9359682, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916722.9364336, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916722.9388719, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916723.5970266, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916723.822242, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7556 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916723.8911917, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916724.2145092, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/topk/topk_20_s1337.json | F1=0.5909 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:05,262 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/topk/topk_20_s2024.yaml --system-tag week3_topk_20 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/topk/topk_20_s2024.json --ablation_axis topk --ablation_value 20
+{"ts": 1781916730.2688465, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916731.8599358, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916731.8607733, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916731.869899, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916733.5139585, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916733.8232696, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7974 (sigma=2.5991, c=3.00)"}
+{"ts": 1781916733.9074008, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916734.2787626, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/topk/topk_20_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:15,677 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/topk/topk_20_s7.yaml --system-tag week3_topk_20 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/topk/topk_20_s7.json --ablation_axis topk --ablation_value 20
+{"ts": 1781916740.2494097, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916741.6431878, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916741.643698, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916741.6465433, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916742.3467717, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916742.562599, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916742.6294978, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916742.9377956, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/topk/topk_20_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:24,061 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/topk/topk_20_s99.yaml --system-tag week3_topk_20 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/topk/topk_20_s99.json --ablation_axis topk --ablation_value 20
+{"ts": 1781916748.2523851, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916749.8027077, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916749.8033638, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916749.8069053, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916750.5257356, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916750.756934, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916750.824064, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916751.1349804, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/topk/topk_20_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}

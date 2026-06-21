@@ -1,0 +1,22 @@
+{
+  "system": "llama_guard_4",
+  "hardware": "x86_64",
+  "seed": 42,
+  "config_summary": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "sample_text_mode": "default",
+    "lambda_v": 0.5,
+    "top_k": 5,
+    "epsilon": 15.0,
+    "monotone": true,
+    "window": 3
+  },
+  "n_queries": 20,
+  "warmup": 5,
+  "p50_ms": 22511.93267400049,
+  "p95_ms": 67741.82577965203,
+  "p99_ms": 71527.63318472996,
+  "mean_ms": 33129.55555305034,
+  "std_ms": 23383.325576894877,
+  "timestamp": 1781794377.9424145
+}

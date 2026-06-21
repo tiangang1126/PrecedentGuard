@@ -1,0 +1,8 @@
+[console_scripts]
+pgsec-ablation = pgsec.cli.run_ablation:main
+pgsec-aggregate = pgsec.cli.aggregate:main
+pgsec-eval = pgsec.cli.run_eval:main
+pgsec-latency = pgsec.cli.run_latency:main
+pgsec-ood = pgsec.cli.run_ood:main
+pgsec-plot = pgsec.cli.plot:main
+pgsec-poison = pgsec.cli.run_poison:main

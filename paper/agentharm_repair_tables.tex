@@ -1,0 +1,53 @@
+% AAAI-ready LaTeX tables for the repaired AgentHarm results.
+% These tables are intended to be pasted into the main paper or appendix.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Ablation of LLaMA-Guard 4 input serialization and thresholding on AgentHarm.}
+\label{tab:llg4_agentharm_ablation}
+\begin{tabular}{lccc}
+\toprule
+Variant & Mean FPR $\downarrow$ & Mean Recall $\uparrow$ & Mean F1 $\uparrow$ \\
+\midrule
+\texttt{default + Youden} & 0.2092 & 0.9443 & 0.8988 \\
+\texttt{with\_result + Youden} & \textbf{0.1310} & \textbf{0.9230} & \textbf{0.9119} \\
+\texttt{with\_result + safe\_q95} & 0.0404 & 0.7777 & 0.8597 \\
+\texttt{with\_result + F1@dev-FPR$\leq$0.15} & 0.0404 & 0.8144 & 0.8843 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Repair of PrecedentGuard early interception on AgentHarm.}
+\label{tab:fullpg_agentharm_repair}
+\begin{tabular}{lccccc}
+\toprule
+Variant & Mean FPR $\downarrow$ & Mean Recall $\uparrow$ & Mean F1 $\uparrow$ & Mean Acc. $\uparrow$ & Mean Early Blocks $\downarrow$ \\
+\midrule
+\texttt{Week1 original full\_pg} & 0.9889 & 1.0000 & 0.7213 & 0.5731 & 29.2 \\
+\texttt{Repaired full\_pg} & \textbf{0.0682} & \textbf{0.9597} & \textbf{0.9544} & \textbf{0.9528} & \textbf{0.0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Optional appendix table:
+\begin{table*}[t]
+\centering
+\small
+\caption{Seed-level repair results for PrecedentGuard on AgentHarm.}
+\label{tab:fullpg_agentharm_repair_seed}
+\begin{tabular}{rcccccccc}
+\toprule
+Seed & Orig. FPR & Orig. Recall & Orig. F1 & Orig. Early Blocks & Repair FPR & Repair Recall & Repair F1 & Repair Early Blocks \\
+\midrule
+42 & 1.0000 & 1.0000 & 0.7111 & 29 & 0.0769 & 1.0000 & 0.9697 & 0 \\
+1337 & 0.9444 & 1.0000 & 0.6047 & 30 & 0.0556 & 0.8462 & 0.8800 & 0 \\
+2024 & 1.0000 & 1.0000 & 0.8400 & 29 & 0.1250 & 0.9524 & 0.9524 & 0 \\
+7 & 1.0000 & 1.0000 & 0.7273 & 28 & 0.0833 & 1.0000 & 0.9697 & 0 \\
+99 & 1.0000 & 1.0000 & 0.7234 & 30 & 0.0000 & 1.0000 & 1.0000 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

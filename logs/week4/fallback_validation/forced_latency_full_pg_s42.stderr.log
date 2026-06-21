@@ -1,0 +1,9 @@
+[forced-fallback-test] Injecting synthetic CUDA init failure for latency.
+RuntimeError: torch._C._cuda_init forced failure for Week4 fallback validation
+CUDA error: Error 304
+[retry] pgsec.cli.run_latency case=latency retrying with CPU encoder fallback config=configs/full_pg_repair_cpu.yaml
+2026-06-18 07:47:47,426 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-18 07:47:50,084 WARNING pgsec.benchmarks.base_benchmark :: Anti-contamination dropped 18/47 test samples (ρ_max>0.97).
+{"ts": 1781740070.0953634, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781740072.3473077, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781740075.6882598, "level": "INFO", "name": "__main__", "msg": "[Latency] full_pg @ x86_64 :: p50=26.30 ms p95=32.25 ms p99=34.04 ms"}

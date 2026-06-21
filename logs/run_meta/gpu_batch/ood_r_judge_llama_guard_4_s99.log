@@ -1,0 +1,9 @@
+2026-06-20 16:06:05,317 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-20 16:06:05,811 INFO    __main__ :: Train benchmark (agentharm): 468 samples → memory bank
+2026-06-20 16:06:05,822 INFO    __main__ :: Test benchmark (r_judge): 571 OOD samples
+{"ts": 1781942765.8342805, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781942766.1684387, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781942766.234741, "level": "INFO", "name": "pgsec.cli._common", "msg": "Encoder devices: inference=cuda memory_build=cpu"}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 39.01it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 46.33it/s]
+{"ts": 1781943075.6170857, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[llama_guard_4] Youden's J best τ=0.1200, J=0.5781"}
+{"ts": 1781946908.2845461, "level": "INFO", "name": "__main__", "msg": "OOD result saved: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/week2/ood_r_judge_llama_guard_4_s99.json"}

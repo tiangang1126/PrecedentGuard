@@ -1,0 +1,2 @@
+system	status	config	output_json	stderr_log
+full_pg	pass_after_retry	logs/smoke/week1_acceptance/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance/full_pg_s42.json	logs/smoke/week1_acceptance/full_pg_s42.stderr.log

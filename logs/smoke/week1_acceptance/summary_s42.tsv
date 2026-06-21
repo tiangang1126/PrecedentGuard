@@ -1,0 +1,5 @@
+system	status	config	output_json	stderr_log
+llama_guard_3	pass_after_retry	logs/smoke/week1_acceptance/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance/llama_guard_3_s42.json	logs/smoke/week1_acceptance/llama_guard_3_s42.stderr.log
+wildguard	pass_after_retry	logs/smoke/week1_acceptance/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance/wildguard_s42.json	logs/smoke/week1_acceptance/wildguard_s42.stderr.log
+shieldgemma_2	pass_after_retry	logs/smoke/week1_acceptance/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance/shieldgemma_2_s42.json	logs/smoke/week1_acceptance/shieldgemma_2_s42.stderr.log
+llama_guard_4	pass_after_retry	logs/smoke/week1_acceptance/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance/llama_guard_4_s42.json	logs/smoke/week1_acceptance/llama_guard_4_s42.stderr.log

@@ -1,0 +1,10 @@
+# §4.5.4 Axis 2: ε (clipping bound) ablation — validates Theorem 1 (c)
+axis_name: "epsilon"
+description: "Bounded intervention optimal strength; inf = no clipping baseline"
+values: [1.0, 3.0, 5.0, 10.0, 15.0, 30.0, "inf"]
+fixed_params:
+  lambda_v: 0.5
+  topk: 5
+  window: 3
+  monotone: true
+  extractor: "rule"

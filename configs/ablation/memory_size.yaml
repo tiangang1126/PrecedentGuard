@@ -1,0 +1,10 @@
+# §4.5.4 Axis 7: Memory bank scaling law
+axis_name: "memory_size"
+description: "Precedent count -> performance scaling"
+values: [0, 50, 150, 425, 1000, 5000]
+fixed_params:
+  lambda_v: 0.5
+  epsilon: 15.0
+  topk: 5
+  window: 3
+  monotone: true

@@ -1,0 +1,11 @@
+[forced-fallback-test] Injecting synthetic CUDA init failure for poison.
+RuntimeError: torch._C._cuda_init forced failure for Week4 fallback validation
+CUDA error: Error 304
+[retry] pgsec.cli.run_poison case=poison retrying with CPU encoder fallback config=configs/full_pg_repair_cpu.yaml
+2026-06-18 07:47:36,113 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-18 07:47:38,802 WARNING pgsec.benchmarks.base_benchmark :: Anti-contamination dropped 18/47 test samples (ρ_max>0.97).
+{"ts": 1781740058.8113484, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781740059.996959, "level": "INFO", "name": "__main__", "msg": "Attack label_flip: poisoned 17/337"}
+{"ts": 1781740061.12565, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781740061.4218256, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781740062.8883438, "level": "INFO", "name": "__main__", "msg": "Saved logs/week4/fallback_validation/forced_poison_full_pg_s42.json | F1=0.9697 FNR=0.0000 FPR=0.0769"}

@@ -1,0 +1,54 @@
+===== PRECEDENTGUARD STAGE START =====
+stage=monitor
+screen_name=pg_monitor
+run_ts=20260614_203110
+2026年 06月 14日 星期日 20:31:10 CST
+zkti
+ltq
+/home/ltq/project/PrecedentGuard/PrecedentGuard_v2
+gpu_index=5
+gpu_binding=GPU-a58b5dff-77f7-2dca-ba31-324415b10592
+
+===== GPU SNAPSHOT =====
+Sun Jun 14 20:31:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   5  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:BE:00.0 Off |                    0 |
+| N/A   20C    P8             29W /  600W |       3MiB /  97887MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+===== DISK SNAPSHOT =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       7.3T  5.9T 1018G  86% /sda1
+
+===== GIT SNAPSHOT =====
+
+===== COMMAND =====
+while true; do
+    echo =====
+2026年
+06月
+14日
+星期日
+20:31:11
+CST
+=====
+    nvidia-smi -i 5 || nvidia-smi || true
+    echo
+    sleep 60
+done
+

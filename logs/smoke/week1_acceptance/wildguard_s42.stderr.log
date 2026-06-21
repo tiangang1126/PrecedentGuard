@@ -1,0 +1,42 @@
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/cuda/__init__.py:184: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 304: OS call failed or operation not supported on this OS (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+{"ts": 1781524910.0182698, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 294, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 181, in main
+    tmp_embedder = TextEmbedder(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/core/encoders.py", line 50, in __init__
+    self.model = SentenceTransformer(resolved_model_name, device=self.device)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 345, in __init__
+    self.to(device)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1381, in to
+    return self._apply(convert)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  [Previous line repeated 1 more time]
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 964, in _apply
+    param_applied = fn(param)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1367, in convert
+    return t.to(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/cuda/__init__.py", line 424, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 304: OS call failed or operation not supported on this OS
+[retry] wildguard hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/cuda/__init__.py:184: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 304: OS call failed or operation not supported on this OS (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+{"ts": 1781525141.8487027, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781525481.3104827, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781525481.3119898, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781525481.3196018, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [05:35<05:35, 335.16s/it]Loading checkpoint shards: 100%|██████████| 2/2 [07:35<00:00, 208.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [07:35<00:00, 227.59s/it]
+{"ts": 1781526757.7374258, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[wildguard] Youden's J best τ=0.9800, J=0.6222"}
+{"ts": 1781526967.6045523, "level": "INFO", "name": "__main__", "msg": "Saved logs/smoke/week1_acceptance/wildguard_s42.json | F1=0.9375 Recall=0.9375 FPR=0.0769 FNR=0.0625"}

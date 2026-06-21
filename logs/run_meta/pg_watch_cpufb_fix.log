@@ -1,0 +1,315 @@
+===== SMOKE WATCH START =====
+started_at=2026-06-14 23:16:20 CST
+smoke_screen_name=pg_smoke_baselines_cpufb_fix
+smoke_out_dir=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+summary_file=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+sleep_seconds=60
+
+===== 2026-06-14 23:16:20 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:17:20 CST =====
+system	status	config	output_json	stderr_log
+
+===== SMOKE WATCH START =====
+started_at=2026-06-14 23:17:37 CST
+smoke_screen_name=pg_smoke_baselines_cpufb_fix
+smoke_out_dir=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+summary_file=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+sleep_seconds=60
+
+===== 2026-06-14 23:17:37 CST =====
+system	status	config	output_json	stderr_log
+
+===== SMOKE WATCH START =====
+started_at=2026-06-14 23:18:01 CST
+smoke_screen_name=pg_smoke_baselines_cpufb_fix
+smoke_out_dir=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+summary_file=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+sleep_seconds=60
+
+===== 2026-06-14 23:18:01 CST =====
+system	status	config	output_json	stderr_log
+
+===== SMOKE WATCH START =====
+started_at=2026-06-14 23:18:10 CST
+smoke_screen_name=pg_smoke_baselines_cpufb_fix
+smoke_out_dir=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+summary_file=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+sleep_seconds=60
+
+===== 2026-06-14 23:18:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:19:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:20:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:21:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:22:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:23:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:24:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:25:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:26:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:27:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:28:10 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:29:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:30:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:31:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:32:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:33:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:34:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:35:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:36:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:37:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:38:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:39:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:40:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:41:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:42:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:43:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:44:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:45:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:46:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:47:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:48:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:49:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:50:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:51:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:52:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:53:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:54:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:55:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:56:11 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:57:12 CST =====
+system	status	config	output_json	stderr_log
+
+===== 2026-06-14 23:58:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-14 23:59:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:00:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:01:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:02:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:03:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:04:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:05:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:06:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:07:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:08:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:09:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:10:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:11:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:12:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:13:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+
+===== 2026-06-15 00:14:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+
+===== 2026-06-15 00:15:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+
+===== 2026-06-15 00:16:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+
+===== 2026-06-15 00:17:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+
+===== 2026-06-15 00:18:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+
+===== 2026-06-15 00:19:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:20:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+
+===== 2026-06-15 00:21:12 CST =====
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+wildguard	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log
+
+[done] all systems wrote results into logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+
+===== SMOKE WATCH DONE =====
+finished_at=2026-06-15 00:21:13 CST
+final_report=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/final_acceptance_report.md
+
+# Smoke Acceptance Final Report
+
+- finished_at: 2026-06-15 00:21:13 CST
+- smoke_screen_name: pg_smoke_baselines_cpufb_fix
+- smoke_out_dir: logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+
+## Status Table
+
+| system | status | config | output_json | stderr_log |
+|---|---|---|---|---|
+| llama_guard_3 | failed | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log |
+| llama_guard_4 | failed | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log |
+| shieldgemma_2 | failed | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log |
+| wildguard | failed | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json | logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log |
+
+## Decision
+
+- week1_matrix_ready: no
+- recommendation: do not start Week1 full matrix yet.

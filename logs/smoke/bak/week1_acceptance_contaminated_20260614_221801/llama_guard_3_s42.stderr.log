@@ -1,0 +1,5 @@
+{"ts": 1781446277.3642545, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781446408.0099463, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781446408.0103822, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781446408.0158072, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]

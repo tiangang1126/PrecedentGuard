@@ -1,0 +1,198 @@
+2026-06-20 08:52:09,181 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_0_s42.json
+2026-06-20 08:52:09,181 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_0_s1337.json
+2026-06-20 08:52:09,181 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_0_s2024.json
+2026-06-20 08:52:09,181 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_0_s7.json
+2026-06-20 08:52:09,181 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_0_s99.json
+2026-06-20 08:52:09,182 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_50_s42.json
+2026-06-20 08:52:09,182 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_50_s1337.json
+2026-06-20 08:52:09,182 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_50_s2024.json
+2026-06-20 08:52:09,182 INFO    __main__ :: Skipping existing logs/ablation/memory_size/memory_size_50_s7.json
+2026-06-20 08:52:09,193 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_50_s99.yaml --system-tag week3_memory_size_50 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/memory_size/memory_size_50_s99.json --ablation_axis memory_size --ablation_value 50 --memory_limit 50
+{"ts": 1781916734.8520126, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916736.5387697, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916736.53965, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916736.5439308, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916737.2124047, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916737.492861, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916737.5575988, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916737.84977, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_50_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:18,860 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_150_s42.yaml --system-tag week3_memory_size_150 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/memory_size/memory_size_150_s42.json --ablation_axis memory_size --ablation_value 150 --memory_limit 150
+{"ts": 1781916743.4337108, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916744.9277563, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916744.9282568, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916744.9310565, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916745.5382621, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916745.7740028, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916745.8459475, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916746.1391454, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_150_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:27,122 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_150_s1337.yaml --system-tag week3_memory_size_150 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/memory_size/memory_size_150_s1337.json --ablation_axis memory_size --ablation_value 150 --memory_limit 150
+{"ts": 1781916751.7169225, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916753.4043117, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916753.4050012, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916753.4088676, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916754.1336637, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916754.4186645, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7556 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916754.498625, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916754.8578322, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_150_s1337.json | F1=0.5909 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:36,114 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_150_s2024.yaml --system-tag week3_memory_size_150 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/memory_size/memory_size_150_s2024.json --ablation_axis memory_size --ablation_value 150 --memory_limit 150
+{"ts": 1781916760.9395351, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916762.3324451, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916762.3329988, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916762.3365312, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916762.90328, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916763.1389248, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7974 (sigma=2.5991, c=3.00)"}
+{"ts": 1781916763.2010505, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916763.5314279, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_150_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:44,538 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_150_s7.yaml --system-tag week3_memory_size_150 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/memory_size/memory_size_150_s7.json --ablation_axis memory_size --ablation_value 150 --memory_limit 150
+{"ts": 1781916768.949479, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916770.4408755, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916770.4414253, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916770.4442496, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916771.2637105, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916771.530832, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916771.609226, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916772.069675, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_150_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:53,706 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_150_s99.yaml --system-tag week3_memory_size_150 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/memory_size/memory_size_150_s99.json --ablation_axis memory_size --ablation_value 150 --memory_limit 150
+{"ts": 1781916778.5305996, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916779.9136345, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916779.9141932, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916779.917792, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916780.486453, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916780.726636, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916780.7958486, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916781.1528006, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_150_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:02,123 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_425_s42.yaml --system-tag week3_memory_size_425 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/memory_size/memory_size_425_s42.json --ablation_axis memory_size --ablation_value 425 --memory_limit 425
+{"ts": 1781916786.616394, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916787.9765491, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916787.9771485, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916787.9811473, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916788.732524, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916788.965921, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916789.0343769, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916789.3600693, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_425_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:10,358 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_425_s1337.yaml --system-tag week3_memory_size_425 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/memory_size/memory_size_425_s1337.json --ablation_axis memory_size --ablation_value 425 --memory_limit 425
+{"ts": 1781916794.6350625, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916795.9915216, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916795.9920635, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916795.995682, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916796.7965662, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916797.028134, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7556 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916797.096739, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916797.4115908, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_425_s1337.json | F1=0.6047 Recall=1.0000 FPR=0.9444 FNR=0.0000"}
+2026-06-20 08:53:18,233 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_425_s2024.yaml --system-tag week3_memory_size_425 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/memory_size/memory_size_425_s2024.json --ablation_axis memory_size --ablation_value 425 --memory_limit 425
+{"ts": 1781916802.223125, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916803.5210943, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916803.5220838, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916803.5274963, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916804.226159, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916804.4470382, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7974 (sigma=2.5991, c=3.00)"}
+{"ts": 1781916804.511262, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916804.8189456, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_425_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:25,716 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_425_s7.yaml --system-tag week3_memory_size_425 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/memory_size/memory_size_425_s7.json --ablation_axis memory_size --ablation_value 425 --memory_limit 425
+{"ts": 1781916809.8358352, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916811.309125, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916811.3095713, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916811.3125463, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916812.3236434, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916812.5892844, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916812.6575515, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916812.9566832, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_425_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:34,033 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_425_s99.yaml --system-tag week3_memory_size_425 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/memory_size/memory_size_425_s99.json --ablation_axis memory_size --ablation_value 425 --memory_limit 425
+{"ts": 1781916818.9061034, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916820.23566, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916820.236123, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916820.2387097, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916821.1418214, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916821.3872747, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916821.4543672, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916821.7851825, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_425_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:42,629 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_1000_s42.yaml --system-tag week3_memory_size_1000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/memory_size/memory_size_1000_s42.json --ablation_axis memory_size --ablation_value 1000 --memory_limit 1000
+{"ts": 1781916826.58633, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916827.914476, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916827.9150314, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916827.9192038, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916828.7286627, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916828.9607346, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916829.0322764, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916829.3567173, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_1000_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:50,272 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_1000_s1337.yaml --system-tag week3_memory_size_1000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/memory_size/memory_size_1000_s1337.json --ablation_axis memory_size --ablation_value 1000 --memory_limit 1000
+{"ts": 1781916833.936008, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916835.1713243, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916835.1717818, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916835.1741543, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916835.85373, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916836.0860994, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7556 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916836.146885, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916836.4711108, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_1000_s1337.json | F1=0.6047 Recall=1.0000 FPR=0.9444 FNR=0.0000"}
+2026-06-20 08:53:57,328 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_1000_s2024.yaml --system-tag week3_memory_size_1000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/memory_size/memory_size_1000_s2024.json --ablation_axis memory_size --ablation_value 1000 --memory_limit 1000
+{"ts": 1781916841.5893285, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916843.1071196, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916843.1075568, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916843.1096473, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916843.8586547, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916844.0878618, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7974 (sigma=2.5991, c=3.00)"}
+{"ts": 1781916844.1555943, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916844.4316642, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_1000_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:05,408 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_1000_s7.yaml --system-tag week3_memory_size_1000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/memory_size/memory_size_1000_s7.json --ablation_axis memory_size --ablation_value 1000 --memory_limit 1000
+{"ts": 1781916849.2494078, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916850.6053722, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916850.6058505, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916850.608577, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916851.317138, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916851.5476182, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916851.6097167, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916851.9243035, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_1000_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:12,970 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_1000_s99.yaml --system-tag week3_memory_size_1000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/memory_size/memory_size_1000_s99.json --ablation_axis memory_size --ablation_value 1000 --memory_limit 1000
+{"ts": 1781916857.3902981, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916858.5961158, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916858.5966601, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916858.5992744, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916859.636174, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916859.931502, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916860.0238059, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916860.533119, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_1000_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:21,454 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_5000_s42.yaml --system-tag week3_memory_size_5000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/memory_size/memory_size_5000_s42.json --ablation_axis memory_size --ablation_value 5000 --memory_limit 5000
+{"ts": 1781916865.319228, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916866.5886717, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916866.5892284, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916866.592844, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916867.313621, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916867.5748038, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916867.6520882, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916867.960515, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_5000_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:28,841 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_5000_s1337.yaml --system-tag week3_memory_size_5000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/memory_size/memory_size_5000_s1337.json --ablation_axis memory_size --ablation_value 5000 --memory_limit 5000
+{"ts": 1781916872.7531686, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916874.0091133, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916874.0096545, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916874.0127504, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916875.2141843, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916875.4598832, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7556 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916875.534772, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916875.9353945, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_5000_s1337.json | F1=0.6047 Recall=1.0000 FPR=0.9444 FNR=0.0000"}
+2026-06-20 08:54:36,843 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_5000_s2024.yaml --system-tag week3_memory_size_5000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/memory_size/memory_size_5000_s2024.json --ablation_axis memory_size --ablation_value 5000 --memory_limit 5000
+{"ts": 1781916880.9800792, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916882.3062482, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916882.3067153, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916882.309365, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916882.9406369, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916883.172502, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7974 (sigma=2.5991, c=3.00)"}
+{"ts": 1781916883.2446134, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916883.5207903, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_5000_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:44,425 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_5000_s7.yaml --system-tag week3_memory_size_5000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/memory_size/memory_size_5000_s7.json --ablation_axis memory_size --ablation_value 5000 --memory_limit 5000
+{"ts": 1781916888.1650445, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916889.4067814, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916889.4073966, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916889.4110236, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916890.1309826, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916890.3611274, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916890.4225993, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916890.7220879, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_5000_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:54:51,707 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/memory_size/memory_size_5000_s99.yaml --system-tag week3_memory_size_5000 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/memory_size/memory_size_5000_s99.json --ablation_axis memory_size --ablation_value 5000 --memory_limit 5000
+{"ts": 1781916895.8164952, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916897.3608413, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916897.3613095, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916897.3637278, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916898.4357524, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916898.7487118, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916898.8239095, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916899.1465259, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/memory_size/memory_size_5000_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}

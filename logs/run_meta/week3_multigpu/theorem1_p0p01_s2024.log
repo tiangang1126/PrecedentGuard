@@ -1,0 +1,7 @@
+2026-06-20 08:53:13,814 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-20 08:53:15,201 WARNING pgsec.benchmarks.base_benchmark :: Anti-contamination dropped 18/47 test samples (ρ_max>0.97).
+{"ts": 1781916795.2104144, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916795.502269, "level": "INFO", "name": "__main__", "msg": "Attack label_flip: poisoned 3/337"}
+{"ts": 1781916795.7978811, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916795.8457775, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916796.1429698, "level": "INFO", "name": "__main__", "msg": "Saved /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/week3/theorem1/poison_label_p0p01_s2024.json | F1=0.8400 FNR=0.0000 FPR=1.0000"}

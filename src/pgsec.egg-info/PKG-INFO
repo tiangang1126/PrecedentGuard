@@ -1,0 +1,146 @@
+Metadata-Version: 2.4
+Name: pgsec
+Version: 2.0.0
+Summary: PrecedentGuard — Auditable causal-trajectory memory for LLM agent safety governance
+Author: PrecedentGuard Authors
+License: Apache-2.0
+Project-URL: Homepage, https://github.com/precedentguard/precedentguard
+Project-URL: Repository, https://github.com/precedentguard/precedentguard
+Project-URL: Paper, https://arxiv.org/abs/XXXX.XXXXX
+Keywords: LLM safety,AI agents,guardrails,AAAI 2027
+Classifier: Programming Language :: Python :: 3.10
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy==1.26.4
+Requires-Dist: scipy==1.13.1
+Requires-Dist: pandas==2.2.2
+Requires-Dist: scikit-learn==1.5.1
+Requires-Dist: statsmodels==0.14.2
+Requires-Dist: torch==2.10.0
+Requires-Dist: transformers==4.46.0
+Requires-Dist: accelerate==0.34.2
+Requires-Dist: peft==0.13.0
+Requires-Dist: bitsandbytes==0.43.3
+Requires-Dist: sentence-transformers==3.2.0
+Requires-Dist: faiss-cpu==1.8.0.post1
+Requires-Dist: networkx==3.3
+Requires-Dist: datasets==3.0.0
+Requires-Dist: huggingface_hub==0.25.0
+Requires-Dist: jsonlines==4.0.0
+Requires-Dist: pyarrow==17.0.0
+Requires-Dist: cryptography==43.0.1
+Requires-Dist: PyNaCl==1.5.0
+Requires-Dist: matplotlib==3.9.2
+Requires-Dist: seaborn==0.13.2
+Requires-Dist: plotly==5.24.1
+Requires-Dist: pingouin==0.5.5
+Requires-Dist: openai==1.51.0
+Requires-Dist: anthropic==0.34.2
+Requires-Dist: PyYAML==6.0.2
+Requires-Dist: tqdm==4.66.5
+Requires-Dist: click==8.1.7
+Requires-Dist: rich==13.8.1
+Requires-Dist: omegaconf==2.3.0
+Requires-Dist: hydra-core==1.3.2
+Requires-Dist: loguru==0.7.2
+Requires-Dist: pytest==8.3.3
+Requires-Dist: pytest-cov==5.0.0
+Requires-Dist: pytest-xdist==3.6.1
+Requires-Dist: ruff==0.6.8
+Requires-Dist: mypy==1.11.2
+Requires-Dist: wandb==0.18.3
+Requires-Dist: tensorboard==2.17.1
+Dynamic: license-file
+
+# PrecedentGuard — Auditable Causal-Trajectory Memory for Lightweight Agent Safety Governance
+
+> Companion code for the AAAI 2027 submission *"PrecedentGuard: Auditable Causal-Trajectory Memory for Lightweight Agent Safety Governance."*
+
+PrecedentGuard is a five-layer safety-governance framework for tool-using LLM agents:
+
+```
+(a) Signed audit layer (L_i)             ← Ed25519 over WORM ledger
+(b) Typed-graph retrieval (CIAR/T-CIAR)  ← Typed Jaccard over (V, E)
+(c) ε-bounded logit intervention (DMRC)  ← L∞ clipping
+(d) Monotone benign-sensitive exemption  ← min(0, ·) on FPR direction
+(e) Two-tier trust partition             ← {M,G,T,C} poisonable / L signed
+```
+
+Together these give **directional dual-sided provable guarantees** on FNR and
+FPR under bounded memory poisoning (Theorem 1 in the paper).
+
+## Quick start
+
+```bash
+# 1. Environment
+bash scripts/setup_env.sh
+
+# 2. Data + models
+bash scripts/download_data.sh
+bash scripts/download_models.sh
+
+# 3. Reproduce headline tables
+bash scripts/reproduce_paper.sh
+```
+
+## Run the full 6-week experiment matrix
+
+```bash
+bash scripts/run_full_experiment.sh
+```
+
+This sequentially executes:
+
+| Week | Script | Produces |
+|------|--------|----------|
+| 1 | `scripts/week1_main_matrix.sh`     | 13 systems × 5 seeds × AgentHarm  → Table 1 expanded |
+| 2 | `scripts/week2_ood_fpr.sh`         | 4 OOD benchmarks + FPR engineering progression |
+| 3 | `scripts/week3_ablation.sh`        | 8-axis ablation grid + Theorem 1 sweep |
+| 4 | `scripts/week4_poison_latency.sh`  | 7 attacks × 5 rates + p50/p95/p99 latency + obfuscation |
+| 5 | `scripts/week5_annotation_rewrite.sh` | Early-Block hop-alignment + paper merge |
+| 6 | `scripts/week6_release.sh`         | Reproducibility kit (Docker + tarball) |
+
+## Project layout
+
+```
+src/pgsec/
+├── core/         # §3 — Precedent / Encoders / Extractor / CIAR / TCIAR / DMRC / Pipeline / Signing
+├── baselines/    # §4.5.2 — 13 guardrails (LLaMA-Guard 3/4, ShieldGemma 2, Granite Guardian 3.3, …)
+├── attacks/      # §4.5.5 — 7 poisoning attacks (AgentPoison, MINJA, MemoryGraft, …)
+├── benchmarks/   # §4.5.1 — 9 datasets (AgentHarm, AgentSafetyBench, R-Judge, OS-Harm, …)
+├── evaluation/   # §4.5.3 — metrics, bootstrap, McNemar, Bonferroni, hop-alignment, latency
+├── ablation/     # §4.5.4 — 8-axis grid driver
+├── utils/        # seeds, I/O, normalisation, logging
+└── cli/          # entry points: run_eval, run_ablation, run_poison, run_ood, run_latency, aggregate, plot
+
+configs/
+├── default.yaml          # paper §3 default hyperparameters
+├── seeds.yaml            # 5-seed protocol
+├── ablation/*.yaml       # 8 ablation axes (lambda_v, epsilon, window, topk, monotone, extractor, |E|, backbone)
+└── …
+```
+
+## Citation
+
+```bibtex
+@inproceedings{precedentguard2027,
+  title  = {PrecedentGuard: Auditable Causal-Trajectory Memory for Lightweight Agent Safety Governance},
+  author = {PrecedentGuard Authors},
+  booktitle = {AAAI Conference on Artificial Intelligence (AAAI)},
+  year   = {2027}
+}
+```
+
+## License
+
+Apache 2.0 — see `LICENSE`.
+
+## Acknowledgements
+
+Builds on AgentHarm, WildGuard, LLaMA-Guard, ShieldGemma, Granite Guardian, AgentDojo,
+R-Judge, AgentSafetyBench, InjecAgent, AgentPoison, MINJA, PoisonedRAG, GraphRAG, PathRAG,
+DataSentinel, IPIGuard, GuardAgent, TrustAgent. Full references in the paper.

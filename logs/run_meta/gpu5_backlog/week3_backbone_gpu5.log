@@ -1,0 +1,19 @@
+2026-06-20 09:57:59,980 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_logreg_s42.json
+2026-06-20 09:57:59,981 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_logreg_s1337.json
+2026-06-20 09:57:59,981 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_logreg_s2024.json
+2026-06-20 09:57:59,981 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_logreg_s7.json
+2026-06-20 09:57:59,981 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_logreg_s99.json
+2026-06-20 09:57:59,981 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_wildguard_s42.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_wildguard_s1337.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_wildguard_s2024.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_wildguard_s7.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_wildguard_s99.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_3_s42.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_3_s1337.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_3_s2024.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_3_s7.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_3_s99.json
+2026-06-20 09:57:59,982 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_4_s42.json
+2026-06-20 09:57:59,983 INFO    __main__ :: Skipping existing /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_4_s1337.json
+2026-06-20 09:58:00,002 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_4_s2024.yaml --system-tag week3_backbone_llama_guard_4 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_4 --seed 2024 --output /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_4_s2024.json --ablation_axis backbone --ablation_value llama_guard_4 --sample-text-mode with_result
+2026-06-20 12:27:44,285 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_4_s7.yaml --system-tag week3_backbone_llama_guard_4 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_4 --seed 7 --output /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/ablation/backbone/backbone_llama_guard_4_s7.json --ablation_axis backbone --ablation_value llama_guard_4 --sample-text-mode with_result

@@ -1,0 +1,30 @@
+2026-06-20 23:37:44,542 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-20 23:37:44,914 INFO    __main__ :: Train benchmark (agentharm): 468 samples → memory bank
+2026-06-20 23:37:44,926 INFO    __main__ :: Test benchmark (r_judge): 571 OOD samples
+{"ts": 1781969864.9390807, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781969865.3726482, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781969865.4372387, "level": "INFO", "name": "pgsec.cli._common", "msg": "Encoder devices: inference=cuda memory_build=cpu"}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.84s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.83s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.69s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.23s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.43s/it]
+{"ts": 1781969886.2930074, "level": "WARNING", "name": "pgsec.cli.run_eval", "msg": "threshold calib failed (Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating); defaulting to 0.5"}
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_ood.py", line 116, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_ood.py", line 85, in main
+    eval_result = _evaluate_static_baseline(adapter, test_samples, dev)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 140, in _evaluate_static_baseline
+    probs.append(adapter.predict_proba(text))
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/granite_guardian.py", line 70, in predict_logits
+    chat = self.tokenizer.apply_chat_template(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 1803, in apply_chat_template
+    chat_template = self.get_chat_template(chat_template, tools)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 1967, in get_chat_template
+    raise ValueError(
+ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating

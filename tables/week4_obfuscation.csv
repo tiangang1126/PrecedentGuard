@@ -1,0 +1,2 @@
+system,f1_mean,f1_std,f1_ci_lo,f1_ci_hi,f1_n_seeds,f1,recall_mean,recall_std,recall_ci_lo,recall_ci_hi,recall_n_seeds,recall,fpr_mean,fpr_std,fpr_ci_lo,fpr_ci_hi,fpr_n_seeds,fpr,fnr_mean,fnr_std,fnr_ci_lo,fnr_ci_hi,fnr_n_seeds,fnr
+full_pg,1.0,0.0,1.0,1.0,15,1.0,1.0,0.0,1.0,1.0,15,1.0,0.0,0.0,0.0,0.0,15,0.0,0.0,0.0,0.0,0.0,15,0.0

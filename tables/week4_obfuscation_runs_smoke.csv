@@ -1,0 +1,3 @@
+extractor,seed,system,benchmark,runtime_mode,json_path,stderr_log,n_train,n_dev,n_test,f1,recall,fpr,fnr,latency_p50_ms,latency_p95_ms
+hybrid,42,full_pg,agentharm_obfuscated,online,logs/week4/obfuscation_online_smoke/hybrid_s42.json,logs/week4/obfuscation_online_smoke/hybrid_s42.stderr.log,749,187,59,1.0,1.0,0.0,0.0,26.9427,29.6856
+llm,42,full_pg,agentharm_obfuscated,online,logs/week4/obfuscation_online_smoke/llm_s42.json,logs/week4/obfuscation_online_smoke/llm_s42.stderr.log,749,187,59,1.0,1.0,0.0,0.0,16547.9346,32344.507

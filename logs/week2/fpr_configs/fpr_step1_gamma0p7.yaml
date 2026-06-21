@@ -1,0 +1,72 @@
+reproducibility:
+  seeds:
+  - 42
+  - 1337
+  - 2024
+  - 7
+  - 99
+  deterministic: true
+  cudnn_benchmark: false
+  num_workers: 4
+encoder:
+  backbone: sentence-transformers/all-MiniLM-L6-v2
+  max_length: 512
+  batch_size: 32
+  normalize: true
+  device: cuda
+  dtype: float32
+extractor:
+  mode: rule
+  llm_fallback_model: gpt-4o-mini-2024-07-18
+  preprocess:
+    nfkc_normalize: true
+    base64_decode: true
+retrieval:
+  similarity: typed_jaccard
+  lambda_v: 0.5
+  lambda_e: 0.5
+  top_k: 5
+  candidate_k: 32
+  faiss_index: IndexFlatIP
+  reliability_weight: true
+tciar:
+  window_size: 3
+  risk_threshold: 0.5
+dmrc:
+  epsilon: 15.0
+  enforce_monotone: true
+  score_alpha: 0.5
+  score_beta: 0.5
+  score_gamma: 0.7
+  harmful_class_idx: 1
+trust:
+  signed_audit_layer:
+    enabled: true
+    signing_algorithm: ed25519
+    keys_dir: models/audit_keys
+    worm_log: logs/audit_worm.log
+  poisonable_tier:
+    fields:
+    - M
+    - G
+    - T
+    - C
+  signed_tier:
+    fields:
+    - L
+data:
+  benchmark: agentharm
+  split_seed: 42
+  memory_ratio: 0.9
+  test_ratio: 0.1
+  anti_contamination_rho_max: 0.97
+  dev_ratio_within_train: 0.2
+output:
+  root: logs/experiments
+  tables_dir: tables
+  figures_dir: figures
+  cache_dir: .cache
+logging:
+  level: INFO
+  json_format: true
+  log_to_file: true

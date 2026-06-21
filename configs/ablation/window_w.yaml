@@ -1,0 +1,9 @@
+# §4.5.4 Axis 3: W (T-CIAR window) ablation
+axis_name: "window"
+description: "Validate §3.2 W=3 rationale"
+values: [1, 2, 3, 5, 7, "full"]
+fixed_params:
+  lambda_v: 0.5
+  epsilon: 15.0
+  topk: 5
+  monotone: true

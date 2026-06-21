@@ -1,0 +1,13 @@
+{"task": "ood_r_judge_full_pg_s42", "returncode": 1, "finished_at": "2026-06-20T09:11:45"}
+{"task": "ood_r_judge_full_pg_s1337", "returncode": 1, "finished_at": "2026-06-20T09:11:45"}
+{"task": "ood_r_judge_full_pg_s2024", "returncode": 1, "finished_at": "2026-06-20T09:11:45"}
+{"task": "ood_r_judge_full_pg_s7", "returncode": 1, "finished_at": "2026-06-20T09:11:45"}
+{"task": "ood_r_judge_full_pg_s99", "returncode": 1, "finished_at": "2026-06-20T09:11:45"}
+{"task": "ood_r_judge_vanilla_rag_s42", "returncode": 0, "finished_at": "2026-06-20T09:12:10"}
+{"task": "ood_r_judge_vanilla_rag_s1337", "returncode": 0, "finished_at": "2026-06-20T09:12:10"}
+{"task": "ood_r_judge_vanilla_rag_s2024", "returncode": 0, "finished_at": "2026-06-20T09:12:10"}
+{"task": "ood_r_judge_full_pg_s42", "returncode": 0, "finished_at": "2026-06-20T09:12:51"}
+{"task": "ood_r_judge_full_pg_s1337", "returncode": 0, "finished_at": "2026-06-20T09:12:51"}
+{"task": "ood_r_judge_full_pg_s2024", "returncode": 0, "finished_at": "2026-06-20T09:12:51"}
+{"task": "ood_r_judge_full_pg_s7", "returncode": 0, "finished_at": "2026-06-20T09:13:10"}
+{"task": "ood_r_judge_full_pg_s99", "returncode": 0, "finished_at": "2026-06-20T09:13:10"}

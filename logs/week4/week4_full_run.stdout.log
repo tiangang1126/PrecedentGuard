@@ -1,0 +1,31 @@
+2026-06-18 10:17:12,973 INFO    __main__ :: Loading 525 JSON results from logs/week4/poison
+2026-06-18 10:17:14,020 INFO    __main__ :: Bonferroni α_corrected=0.02500 over 2 comparisons
+2026-06-18 10:17:14,022 INFO    __main__ :: Saved 3 rows -> tables/week4_poison_matrix.csv
+     system  f1_mean  f1_std  f1_ci_lo  f1_ci_hi  f1_n_seeds  recall_mean  recall_std  recall_ci_lo  recall_ci_hi  recall_n_seeds  fnr_mean  fnr_std  fnr_ci_lo  fnr_ci_hi  fnr_n_seeds  fpr_mean  fpr_std  fpr_ci_lo  fpr_ci_hi  fpr_n_seeds  mcnemar_p_combined  cohen_d_f1_vs_pivot  mcnemar_p_bonferroni
+    full_pg   0.9447  0.0460    0.9377    0.9514         175       0.9464      0.0689        0.9361        0.9564             175    0.0536   0.0689     0.0436     0.0639          175    0.0756   0.0509     0.0683     0.0832          175                 NaN                  NaN              1.000000
+     logreg   0.9699  0.0466    0.9629    0.9766         175       0.9692      0.0617        0.9596        0.9780             175    0.0308   0.0617     0.0220     0.0404          175    0.0265   0.0332     0.0216     0.0314          175            0.939895               0.5448              1.000000
+vanilla_rag   0.7256  0.1426    0.7044    0.7459         175       0.7155      0.2187        0.6823        0.7466             175    0.2845   0.2187     0.2534     0.3177          175    0.3007   0.2177     0.2680     0.3328          175            0.000009              -2.0678              0.000019
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/plot.py", line 122, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/plot.py", line 116, in main
+    plot_poison_robustness(csv, out)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/plot.py", line 74, in plot_poison_robustness
+    sns.lineplot(data=df, x="poisoning_rate", y="fnr",
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/relational.py", line 485, in lineplot
+    p = _LinePlotter(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/relational.py", line 216, in __init__
+    super().__init__(data=data, variables=variables)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/_core/data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/seaborn/_core/data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `poisoning_rate` for `x`. An entry with this name does not appear in `data`.

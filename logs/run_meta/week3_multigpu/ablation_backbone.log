@@ -1,0 +1,658 @@
+2026-06-20 08:52:41,875 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_logreg_s42.yaml --system-tag week3_backbone_logreg -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system logreg --seed 42 --output logs/ablation/backbone/backbone_logreg_s42.json --ablation_axis backbone --ablation_value logreg
+{"ts": 1781916765.9920971, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916767.3408036, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916767.3414147, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916767.3449574, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916768.0742676, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916768.1249144, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916768.297787, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_logreg_s42.json | F1=0.9697 Recall=1.0000 FPR=0.0769 FNR=0.0000"}
+2026-06-20 08:52:49,475 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_logreg_s1337.yaml --system-tag week3_backbone_logreg -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system logreg --seed 1337 --output logs/ablation/backbone/backbone_logreg_s1337.json --ablation_axis backbone --ablation_value logreg
+{"ts": 1781916774.3933072, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916775.712294, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916775.7128773, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916775.7171845, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916777.6116607, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916777.6637008, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916777.8369362, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_logreg_s1337.json | F1=0.8800 Recall=0.8462 FPR=0.0556 FNR=0.1538"}
+2026-06-20 08:52:58,825 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_logreg_s2024.yaml --system-tag week3_backbone_logreg -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system logreg --seed 2024 --output logs/ablation/backbone/backbone_logreg_s2024.json --ablation_axis backbone --ablation_value logreg
+{"ts": 1781916783.0821688, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916784.3059504, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916784.3064802, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916784.3091617, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916785.6522207, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916785.7061906, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916785.9327466, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_logreg_s2024.json | F1=1.0000 Recall=1.0000 FPR=0.0000 FNR=0.0000"}
+2026-06-20 08:53:07,013 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_logreg_s7.yaml --system-tag week3_backbone_logreg -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system logreg --seed 7 --output logs/ablation/backbone/backbone_logreg_s7.json --ablation_axis backbone --ablation_value logreg
+{"ts": 1781916791.1906152, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916792.5220027, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916792.522545, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916792.5253522, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916793.150906, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916793.201979, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916793.4321456, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_logreg_s7.json | F1=1.0000 Recall=1.0000 FPR=0.0000 FNR=0.0000"}
+2026-06-20 08:53:14,557 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_logreg_s99.yaml --system-tag week3_backbone_logreg -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system logreg --seed 99 --output logs/ablation/backbone/backbone_logreg_s99.json --ablation_axis backbone --ablation_value logreg
+{"ts": 1781916798.4897435, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916799.6820886, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916799.6826508, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916799.6865644, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916800.2586603, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916800.317058, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916800.501152, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_logreg_s99.json | F1=1.0000 Recall=1.0000 FPR=0.0000 FNR=0.0000"}
+2026-06-20 08:53:21,515 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_wildguard_s42.yaml --system-tag week3_backbone_wildguard -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system wildguard --seed 42 --output logs/ablation/backbone/backbone_wildguard_s42.json --ablation_axis backbone --ablation_value wildguard
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.27s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.11it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.05it/s]
+/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py:2479: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cuda, whereas the model is on cpu. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cpu') before running `.generate()`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 73, in predict_logits
+    out = self.model.generate(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 3557, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 690, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 392, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916805.4481075, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916806.7774227, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916806.778097, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916806.780979, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916809.81541, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:53:30,905 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_wildguard_s1337.yaml --system-tag week3_backbone_wildguard -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system wildguard --seed 1337 --output logs/ablation/backbone/backbone_wildguard_s1337.json --ablation_axis backbone --ablation_value wildguard
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 50.01it/s]
+/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py:2479: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cuda, whereas the model is on cpu. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cpu') before running `.generate()`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 73, in predict_logits
+    out = self.model.generate(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 3557, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 690, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 392, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916816.0626693, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916817.3654413, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916817.3659222, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916817.3683553, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916818.1152914, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:53:39,314 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_wildguard_s2024.yaml --system-tag week3_backbone_wildguard -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system wildguard --seed 2024 --output logs/ablation/backbone/backbone_wildguard_s2024.json --ablation_axis backbone --ablation_value wildguard
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 65.72it/s]
+/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py:2479: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cuda, whereas the model is on cpu. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cpu') before running `.generate()`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 73, in predict_logits
+    out = self.model.generate(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 3557, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 690, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 392, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916823.462336, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916824.7104063, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916824.7108855, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916824.7138283, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916825.350873, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:53:46,349 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_wildguard_s7.yaml --system-tag week3_backbone_wildguard -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system wildguard --seed 7 --output logs/ablation/backbone/backbone_wildguard_s7.json --ablation_axis backbone --ablation_value wildguard
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 65.70it/s]
+/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py:2479: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cuda, whereas the model is on cpu. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cpu') before running `.generate()`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 73, in predict_logits
+    out = self.model.generate(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 3557, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 690, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 392, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916830.376399, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916831.5645597, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916831.5650258, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916831.5673728, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916832.4055374, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:53:53,268 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_wildguard_s99.yaml --system-tag week3_backbone_wildguard -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system wildguard --seed 99 --output logs/ablation/backbone/backbone_wildguard_s99.json --ablation_axis backbone --ablation_value wildguard
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 65.56it/s]
+/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py:2479: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cuda, whereas the model is on cpu. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cpu') before running `.generate()`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 73, in predict_logits
+    out = self.model.generate(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/generation/utils.py", line 3557, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 690, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/mistral/modeling_mistral.py", line 392, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916837.3697782, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916838.596274, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916838.5967321, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916838.6003988, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916839.2291722, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:00,371 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_3_s42.yaml --system-tag week3_backbone_llama_guard_3 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_3 --seed 42 --output logs/ablation/backbone/backbone_llama_guard_3_s42.json --ablation_axis backbone --ablation_value llama_guard_3
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.80it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.78it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.74it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.30it/s]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 81, in predict_logits
+    out = self.model(**inputs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 688, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 422, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916844.8417776, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916846.1055522, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916846.1061215, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916846.108879, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916848.6774058, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:09,837 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_3_s1337.yaml --system-tag week3_backbone_llama_guard_3 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_3 --seed 1337 --output logs/ablation/backbone/backbone_llama_guard_3_s1337.json --ablation_axis backbone --ablation_value llama_guard_3
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 80.79it/s]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 81, in predict_logits
+    out = self.model(**inputs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 688, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 422, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916854.5743926, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916856.1345294, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916856.1352665, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916856.1400769, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916857.2109504, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:18,468 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_3_s2024.yaml --system-tag week3_backbone_llama_guard_3 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_3 --seed 2024 --output logs/ablation/backbone/backbone_llama_guard_3_s2024.json --ablation_axis backbone --ablation_value llama_guard_3
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 157.88it/s]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 81, in predict_logits
+    out = self.model(**inputs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 688, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 422, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916862.413178, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916863.6578112, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916863.6583428, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916863.6608279, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916864.329585, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:25,193 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_3_s7.yaml --system-tag week3_backbone_llama_guard_3 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_3 --seed 7 --output logs/ablation/backbone/backbone_llama_guard_3_s7.json --ablation_axis backbone --ablation_value llama_guard_3
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 159.92it/s]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 81, in predict_logits
+    out = self.model(**inputs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 688, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 422, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916868.8882468, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916869.9858027, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916869.9862826, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916869.9887557, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916870.6572227, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:31,602 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_3_s99.yaml --system-tag week3_backbone_llama_guard_3 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_3 --seed 99 --output logs/ablation/backbone/backbone_llama_guard_3_s99.json --ablation_axis backbone --ablation_value llama_guard_3
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 155.58it/s]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 320, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 268, in main
+    result = _evaluate_static_baseline(adapter, test, dev, text_mode=args.sample_text_mode)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in _evaluate_static_baseline
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 78, in <listcomp>
+    probs = [adapter.predict_proba(text) for text in texts]
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/base_adapter.py", line 34, in predict_proba
+    z = np.asarray(self.predict_logits(x_t), dtype=np.float64).reshape(-1)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 81, in predict_logits
+    out = self.model(**inputs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 688, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/.vendor/transformers/models/llama/modeling_llama.py", line 422, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/sparse.py", line 191, in forward
+    return F.embedding(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)
+{"ts": 1781916875.8392172, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916876.9610596, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916876.961727, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916876.9663787, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916877.6649354, "level": "WARNING", "name": "__main__", "msg": "threshold calib failed (Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)); defaulting to 0.5"}
+2026-06-20 08:54:38,742 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_4_s42.yaml --system-tag week3_backbone_llama_guard_4 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_4 --seed 42 --output logs/ablation/backbone/backbone_llama_guard_4_s42.json --ablation_axis backbone --ablation_value llama_guard_4 --sample-text-mode with_result
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00, 13.57it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 28.57it/s]
+{"ts": 1781916882.8863804, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916883.984176, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916883.9847014, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916883.987587, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781917241.2158, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[llama_guard_4] Youden's J best τ=0.9900, J=0.5436"}
+{"ts": 1781917327.0933962, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_llama_guard_4_s42.json | F1=0.9143 Recall=1.0000 FPR=0.2308 FNR=0.0000"}
+2026-06-20 09:02:08,941 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_4_s1337.yaml --system-tag week3_backbone_llama_guard_4 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_4 --seed 1337 --output logs/ablation/backbone/backbone_llama_guard_4_s1337.json --ablation_axis backbone --ablation_value llama_guard_4 --sample-text-mode with_result
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 66.17it/s]
+{"ts": 1781917332.5774536, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781917333.643525, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781917333.6439927, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781917333.64626, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781917575.9425554, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[llama_guard_4] Youden's J best τ=0.9800, J=0.5111"}
+{"ts": 1781917659.460958, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/backbone/backbone_llama_guard_4_s1337.json | F1=0.9231 Recall=0.9231 FPR=0.0556 FNR=0.0769"}
+2026-06-20 09:07:41,463 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/backbone/backbone_llama_guard_4_s2024.yaml --system-tag week3_backbone_llama_guard_4 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system llama_guard_4 --seed 2024 --output logs/ablation/backbone/backbone_llama_guard_4_s2024.json --ablation_axis backbone --ablation_value llama_guard_4 --sample-text-mode with_result
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_ablation.py", line 140, in <module>
+    main()
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_ablation.py", line 136, in main
+    subprocess.run(cmd, check=False)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 1146, in communicate
+    self.wait()
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 1959, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt

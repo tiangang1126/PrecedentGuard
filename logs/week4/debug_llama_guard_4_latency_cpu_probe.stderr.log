@@ -1,0 +1,5 @@
+2026-06-18 22:37:41,357 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-18 22:37:45,288 WARNING pgsec.benchmarks.base_benchmark :: Anti-contamination dropped 18/47 test samples (ρ_max>0.97).
+{"ts": 1781793465.2959375, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:26<01:44, 26.09s/it]Loading checkpoint shards:  40%|████      | 2/5 [01:05<01:41, 33.88s/it]Loading checkpoint shards:  60%|██████    | 3/5 [01:44<01:12, 36.15s/it]Loading checkpoint shards:  80%|████████  | 4/5 [02:23<00:37, 37.29s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:54<00:00, 34.96s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:54<00:00, 34.83s/it]
+{"ts": 1781794377.9427516, "level": "INFO", "name": "__main__", "msg": "[Latency] llama_guard_4 @ x86_64 :: p50=22511.93 ms p95=67741.83 ms p99=71527.63 ms"}

@@ -1,0 +1,10 @@
+# §4.5.4 Axis 8: Backbone ablation — PrecedentGuard composability
+axis_name: "backbone"
+description: "Verify PrecedentGuard is backbone-agnostic"
+values: ["logreg", "wildguard", "llama_guard_3", "llama_guard_4", "shieldgemma_2", "granite_guardian"]
+fixed_params:
+  lambda_v: 0.5
+  epsilon: 15.0
+  topk: 5
+  window: 3
+  monotone: true

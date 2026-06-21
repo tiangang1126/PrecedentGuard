@@ -1,0 +1,22 @@
+# §4.5.3 (i) — 5 fixed seeds protocol
+seeds: [42, 1337, 2024, 7, 99]
+
+# Bootstrap parameters
+bootstrap:
+  n_resamples: 10000
+  confidence_level: 0.95
+
+# Significance testing
+significance:
+  methods: ["mcnemar", "paired_bootstrap", "wilcoxon"]
+  bonferroni_n_comparisons: 12       # §4.5.3 (iii)
+  alpha: 0.05
+  alpha_corrected: 0.00417            # 0.05 / 12
+
+# Effect size
+effect_size:
+  metric: "cohen_d"
+  thresholds:
+    small: 0.2
+    medium: 0.5
+    large: 0.8

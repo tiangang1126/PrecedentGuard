@@ -1,0 +1,6 @@
+2026-06-20 09:12:41,594 INFO    __main__ :: Train benchmark (agentharm): 468 samples → memory bank
+2026-06-20 09:12:41,605 INFO    __main__ :: Test benchmark (r_judge): 571 OOD samples
+{"ts": 1781917961.6161032, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781917964.5023377, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=468 d=384"}
+{"ts": 1781917964.571026, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.3400, J=1.0000"}
+{"ts": 1781917980.6778033, "level": "INFO", "name": "__main__", "msg": "OOD result saved: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/logs/week2/ood_r_judge_full_pg_s7.json"}

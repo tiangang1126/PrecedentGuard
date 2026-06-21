@@ -1,0 +1,6 @@
+axis,value,system,extractor_mode,sample_text_mode,top_k,window,epsilon,lambda_v,monotone,memory_limit,f1_mean,f1_std,f1_ci_lo,f1_ci_hi,f1_n_seeds,f1,recall_mean,recall_std,recall_ci_lo,recall_ci_hi,recall_n_seeds,recall,fpr_mean,fpr_std,fpr_ci_lo,fpr_ci_hi,fpr_n_seeds,fpr,fnr_mean,fnr_std,fnr_ci_lo,fnr_ci_hi,fnr_n_seeds,fnr
+lambda_v,0.0,full_pg,rule,default,5,3,15.0,0.0,True,,0.7213,0.0834,0.6522,0.7909,5,0.7213,1.0,0.0,1.0,1.0,5,1.0,0.9889,0.0248,0.9667,1.0,5,0.9889,0.0,0.0,0.0,0.0,5,0.0
+lambda_v,0.2,full_pg,rule,default,5,3,15.0,0.2,True,,0.7213,0.0834,0.6522,0.7909,5,0.7213,1.0,0.0,1.0,1.0,5,1.0,0.9889,0.0248,0.9667,1.0,5,0.9889,0.0,0.0,0.0,0.0,5,0.0
+lambda_v,0.5,full_pg,rule,default,5,3,15.0,0.5,True,,0.7213,0.0834,0.6522,0.7909,5,0.7213,1.0,0.0,1.0,1.0,5,1.0,0.9889,0.0248,0.9667,1.0,5,0.9889,0.0,0.0,0.0,0.0,5,0.0
+lambda_v,0.8,full_pg,rule,default,5,3,15.0,0.8,True,,0.7213,0.0834,0.6522,0.7909,5,0.7213,1.0,0.0,1.0,1.0,5,1.0,0.9889,0.0248,0.9667,1.0,5,0.9889,0.0,0.0,0.0,0.0,5,0.0
+lambda_v,1.0,full_pg,rule,default,5,3,15.0,1.0,True,,0.7276,0.0849,0.6616,0.802,5,0.7276,1.0,0.0,1.0,1.0,5,1.0,0.9528,0.0648,0.9028,1.0,5,0.9528,0.0,0.0,0.0,0.0,5,0.0

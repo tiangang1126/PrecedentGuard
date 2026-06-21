@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/scripts/run_module_with_cpu_fallback.py", line 84, in <module>
+    raise SystemExit(main())
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/scripts/run_module_with_cpu_fallback.py", line 65, in main
+    initial = _run(py, args.module, config_path, rest)
+  File "/sda1/ltq/PrecedentGuard/PrecedentGuard_v2/scripts/run_module_with_cpu_fallback.py", line 44, in _run
+    return subprocess.run(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/subprocess.py", line 2021, in _communicate
+    ready = selector.select(timeout)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/selectors.py", line 416, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

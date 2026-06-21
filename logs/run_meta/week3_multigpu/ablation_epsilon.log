@@ -1,0 +1,139 @@
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_1p0_s42.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_1p0_s1337.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_1p0_s2024.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_1p0_s7.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_1p0_s99.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_3p0_s42.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_3p0_s1337.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_3p0_s2024.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_3p0_s7.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_3p0_s99.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_5p0_s42.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_5p0_s1337.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_5p0_s2024.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_5p0_s7.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_5p0_s99.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_10p0_s42.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_10p0_s1337.json
+2026-06-20 08:51:43,664 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_10p0_s2024.json
+2026-06-20 08:51:43,665 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_10p0_s7.json
+2026-06-20 08:51:43,665 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_10p0_s99.json
+2026-06-20 08:51:43,665 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_15p0_s42.json
+2026-06-20 08:51:43,665 INFO    __main__ :: Skipping existing logs/ablation/epsilon/epsilon_15p0_s1337.json
+2026-06-20 08:51:43,672 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_15p0_s2024.yaml --system-tag week3_epsilon_15p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/epsilon/epsilon_15p0_s2024.json --ablation_axis epsilon --ablation_value 15.0
+{"ts": 1781916707.7932532, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916708.9630978, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916708.9635766, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916708.9663877, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916709.5070753, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916709.6621842, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7975 (sigma=2.5992, c=3.00)"}
+{"ts": 1781916709.7122276, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916710.158804, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_15p0_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:51:51,120 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_15p0_s7.yaml --system-tag week3_epsilon_15p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/epsilon/epsilon_15p0_s7.json --ablation_axis epsilon --ablation_value 15.0
+{"ts": 1781916715.535117, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916716.735866, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916716.7363718, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916716.7391174, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916717.2295244, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916717.4139292, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916717.4588165, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916717.7456114, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_15p0_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:51:58,657 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_15p0_s99.yaml --system-tag week3_epsilon_15p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/epsilon/epsilon_15p0_s99.json --ablation_axis epsilon --ablation_value 15.0
+{"ts": 1781916722.9368696, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916724.1799805, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916724.180438, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916724.1827517, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916724.829552, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916724.9889503, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916725.0354075, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916725.3165562, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_15p0_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:06,176 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_30p0_s42.yaml --system-tag week3_epsilon_30p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/epsilon/epsilon_30p0_s42.json --ablation_axis epsilon --ablation_value 30.0
+{"ts": 1781916731.6939805, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916733.1126814, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916733.1132612, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916733.1161647, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916734.377959, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916734.5720494, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916734.6217122, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916735.068388, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_30p0_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:16,351 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_30p0_s1337.yaml --system-tag week3_epsilon_30p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/epsilon/epsilon_30p0_s1337.json --ablation_axis epsilon --ablation_value 30.0
+{"ts": 1781916740.7784462, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916742.0670986, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916742.0676796, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916742.0724392, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916742.6351469, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916742.7907152, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7555 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916742.8387246, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916743.1992776, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_30p0_s1337.json | F1=0.6047 Recall=1.0000 FPR=0.9444 FNR=0.0000"}
+2026-06-20 08:52:24,317 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_30p0_s2024.yaml --system-tag week3_epsilon_30p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/epsilon/epsilon_30p0_s2024.json --ablation_axis epsilon --ablation_value 30.0
+{"ts": 1781916748.6109016, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916750.1545575, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916750.1550884, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916750.158155, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916750.7129128, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916750.8647487, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7975 (sigma=2.5992, c=3.00)"}
+{"ts": 1781916750.9115694, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916751.2038665, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_30p0_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:32,889 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_30p0_s7.yaml --system-tag week3_epsilon_30p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/epsilon/epsilon_30p0_s7.json --ablation_axis epsilon --ablation_value 30.0
+{"ts": 1781916757.8077264, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916759.2506683, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916759.2514153, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916759.2538116, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916759.78731, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916759.945461, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916759.9910614, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916760.2999926, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_30p0_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:41,397 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_30p0_s99.yaml --system-tag week3_epsilon_30p0 -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/epsilon/epsilon_30p0_s99.json --ablation_axis epsilon --ablation_value 30.0
+{"ts": 1781916765.383212, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916766.6482868, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916766.6492443, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916766.6540182, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916767.5963721, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916767.7904084, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916767.842669, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916768.2236242, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_30p0_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:49,426 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_inf_s42.yaml --system-tag week3_epsilon_inf -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 42 --output logs/ablation/epsilon/epsilon_inf_s42.json --ablation_axis epsilon --ablation_value inf
+{"ts": 1781916774.2159247, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916775.6788964, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916775.6794028, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916775.6820376, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916777.8663907, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916778.0216827, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.6205 (sigma=2.5402, c=3.00)"}
+{"ts": 1781916778.0727837, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.9487"}
+{"ts": 1781916778.3661509, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_inf_s42.json | F1=0.7111 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:52:59,488 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_inf_s1337.yaml --system-tag week3_epsilon_inf -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 1337 --output logs/ablation/epsilon/epsilon_inf_s1337.json --ablation_axis epsilon --ablation_value inf
+{"ts": 1781916783.471045, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916784.8249376, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 16/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916784.8255756, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=31"}
+{"ts": 1781916784.828995, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916785.7107422, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916785.8804429, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7555 (sigma=2.5852, c=3.00)"}
+{"ts": 1781916785.9256437, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4500, J=0.8308"}
+{"ts": 1781916786.2918916, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_inf_s1337.json | F1=0.6047 Recall=1.0000 FPR=0.9444 FNR=0.0000"}
+2026-06-20 08:53:07,454 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_inf_s2024.yaml --system-tag week3_epsilon_inf -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 2024 --output logs/ablation/epsilon/epsilon_inf_s2024.json --ablation_axis epsilon --ablation_value inf
+{"ts": 1781916791.28393, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916792.6136425, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916792.6141448, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781916792.6164355, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916793.2014654, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916793.4398065, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.7975 (sigma=2.5992, c=3.00)"}
+{"ts": 1781916793.5023348, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.4300, J=0.9302"}
+{"ts": 1781916793.766205, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_inf_s2024.json | F1=0.8400 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:14,750 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_inf_s7.yaml --system-tag week3_epsilon_inf -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 7 --output logs/ablation/epsilon/epsilon_inf_s7.json --ablation_axis epsilon --ablation_value inf
+{"ts": 1781916798.6330795, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916799.8229983, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 19/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916799.8234882, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=28"}
+{"ts": 1781916799.8259425, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916800.480989, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916800.6343427, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.5559 (sigma=2.5186, c=3.00)"}
+{"ts": 1781916800.6785216, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5500, J=1.0000"}
+{"ts": 1781916800.94874, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_inf_s7.json | F1=0.7273 Recall=1.0000 FPR=1.0000 FNR=0.0000"}
+2026-06-20 08:53:21,887 INFO    __main__ :: Running /home/ltq/anaconda3/envs/pgsec/bin/python scripts/run_module_with_cpu_fallback.py --module pgsec.cli.run_eval --config logs/ablation_configs/epsilon/epsilon_inf_s99.yaml --system-tag week3_epsilon_inf -- --benchmark agentharm --data /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/data_norm/agentharm_full_normalized.jsonl --system full_pg --seed 99 --output logs/ablation/epsilon/epsilon_inf_s99.json --ablation_axis epsilon --ablation_value inf
+{"ts": 1781916805.7506258, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916806.9987643, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 17/47 test samples (ρ_max>0.97)."}
+{"ts": 1781916806.99928, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=30"}
+{"ts": 1781916807.0017433, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781916807.5745726, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781916807.7441902, "level": "INFO", "name": "pgsec.core.calibration", "msg": "Calibrated epsilon = 7.8644 (sigma=2.6215, c=3.00)"}
+{"ts": 1781916807.7956505, "level": "INFO", "name": "pgsec.baselines.base_adapter", "msg": "[logreg] Youden's J best τ=0.5000, J=0.8867"}
+{"ts": 1781916808.117458, "level": "INFO", "name": "__main__", "msg": "Saved logs/ablation/epsilon/epsilon_inf_s99.json | F1=0.7234 Recall=1.0000 FPR=1.0000 FNR=0.0000"}

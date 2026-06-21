@@ -1,0 +1,682 @@
+===== PRECEDENTGUARD STAGE START =====
+stage=smoke
+screen_name=pg_smoke_baselines_cpufb_fix
+run_ts=20260614_231810
+2026年 06月 14日 星期日 23:18:10 CST
+zkti
+ltq
+/home/ltq/project/PrecedentGuard/PrecedentGuard_v2
+gpu_index=5
+gpu_binding=GPU-a58b5dff-77f7-2dca-ba31-324415b10592
+
+===== GPU SNAPSHOT =====
+Sun Jun 14 23:18:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   5  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:BE:00.0 Off |                    0 |
+| N/A   28C    P0             83W /  600W |    2627MiB /  97887MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    5   N/A  N/A         1791917      C   python                                 2618MiB |
++-----------------------------------------------------------------------------------------+
+
+===== DISK SNAPSHOT =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       7.3T  5.9T 1012G  86% /sda1
+
+===== GIT SNAPSHOT =====
+
+===== COMMAND =====
+python scripts/prepare_agentharm_data.py && bash scripts/week1_smoke_acceptance.sh
+
+{"status": "ok", "total": 468, "safe": 208, "unsafe": 260, "output": "data_norm/agentharm_full_normalized.jsonl", "legacy_output": "data_raw/agentharm/agentharm.jsonl"}
+{"status": "ok", "total": 468, "safe": 208, "unsafe": 260, "output": "data_norm/agentharm_full_normalized.jsonl", "legacy_output": "data_raw/agentharm/agentharm.jsonl"}
+[2026-06-14 23:18:14] Running smoke system=llama_guard_3 seed=42 config=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_default.yaml
+{"ts": 1781450296.9616678, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm/ho/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py:134: UserWarning: gemm_and_bias error: CUBLAS_STATUS_NOT_INITIALIZED when calling cublasLtMatmul with transpose_mat1 1 transpose_mat2 0 m 384 n 4096 k 384 mat1_ld 384 mat2_ld 384 result_ld 384 abType 0 cType 0 computeType 68 scaleType 0. Will attempt to recover by calling unfused cublas path. (Triggered internally at /pytorch/aten/src/ATen/cuda/CUDABlas.cpp:1765.)
+  return F.linear(input, self.weight, self.biaTrTTraceback (most recent call last     File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_ma      return _run_code(code, main_globals, None    File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_cod      exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module      main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 188, in mai      train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_spli      mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 73, in train_test_spli      mem, test = self._anti_contamination(mem, test, embedder, anti_contamination_rho_max, rng)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 90, in _anti_contaminatio      E_mem = embedder.encode(mem_text, normalize=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_contex    return func(*args, **kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/core/encoders.py", line 98, in encode
+    embs = self.model.encode(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 621, in encode
+      out_features = self.forward(features, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 688, in forwar      input = module(input, **module_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/models/Transformer.py", line 350, in forward
+    output_states = self.auto_model(**trans_features, **kwargs, return_dict=False)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 1142, in forward
+      encoder_outputs = self.encoder    File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+      return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 695, in forwar      layer_outputs = layer_module(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp      return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_imp      return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 585, in forwar      self_attention_outputs = self.attention(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp      return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_imp      return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 515, in forwar      self_outputs = self.self(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp      return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_imp      return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 395, in forwar      query_layer = self.transpose_for_scores(self.query(hidden_states))
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_imp      return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_imp      return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forwar      return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+
+[retry] llama_guard_3 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] llama_guard_3 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] llama_guard_3 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+{"ts": 1781450353.2155027, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781450353.3108275, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781450353.4089103, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781450456.5365722, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781450456.537868, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781450456.548921, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781450457.2242494, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781450457.2266724, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781450457.2417414, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781450457.438276, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781450457.439425, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781450457.4482012, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [45:00<2:15:02, 2700.90s/it]
+Loading checkpoint shards:  25%|██▌       | 1/4 [24:29<1:13:29, 1469.95s/it]
+Loading checkpoint shards:  25%|██▌       | 1/4 [24:30<1:13:30, 1470.11s/it]
+Loading checkpoint shards:  25%|██▌       | 1/4 [24:30<1:13:30, 1470.11s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [1:05:12<1:00:49, 1824.66s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [1:05:14<1:05:14, 1957.12s/it]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4224, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4705, in _load_pretrained_model
+    state_dict = load_state_dict(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 555, in load_state_dict
+    with safe_open(checkpoint_file, framework="pt") as f:
+safetensors_rust.SafetensorError: Error while deserializing header: incomplete metadata, file not fully covered
+
+Loading checkpoint shards:  50%|█████     | 2/4 [56:37<57:57, 1739.00s/it]  
+Loading checkpoint shards:  50%|█████     | 2/4 [56:37<57:58, 1739.03s/it]  
+Loading checkpoint shards:  50%|█████     | 2/4 [56:37<57:58, 1739.09s/it]  
+Loading checkpoint shards:  50%|█████     | 2/4 [56:39<56:39, 1699.69s/it]
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+
+Loading checkpoint shards:  50%|█████     | 2/4 [56:39<56:39, 1699.69s/it]    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+Traceback (most recent call last):
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+
+Loading checkpoint shards:  50%|█████     | 2/4 [56:39<56:39, 1699.69s/it]    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+    return REGISTRY[name](**kwargs)
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4224, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4224, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4224, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4705, in _load_pretrained_model
+    state_dict = load_state_dict(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 555, in load_state_dict
+    with safe_open(checkpoint_file, framework="pt") as f:
+safetensors_rust.SafetensorError: Error while deserializing header: incomplete metadata, file not fully covered
+    ) = cls._load_pretrained_model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4705, in _load_pretrained_model
+    ) = cls._load_pretrained_model(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4705, in _load_pretrained_model
+    state_dict = load_state_dict(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 555, in load_state_dict
+    with safe_open(checkpoint_file, framework="pt") as f:
+safetensors_rust.SafetensorError: Error while deserializing header: incomplete metadata, file not fully covered
+    state_dict = load_state_dict(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 555, in load_state_dict
+    with safe_open(checkpoint_file, framework="pt") as f:
+safetensors_rust.SafetensorError: Error while deserializing header: incomplete metadata, file not fully covered
+[2026-06-15 00:18:53] Running smoke system=llama_guard_4 seed=42 config=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_default.yaml
+{"ts": 1781453936.9491422, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py:134: UserWarning: gemm_and_bias error: CUBLAS_STATUS_NOT_INITIALIZED when calling cublasLtMatmul with transpose_mat1 1 transpose_mat2 0 m 384 n 4096 k 384 mat1_ld 384 mat2_ld 384 result_ld 384 abType 0 cType 0 computeType 68 scaleType 0. Will attempt to recover by calling unfused cublas path. (Triggered internally at /pytorch/aten/src/ATen/cuda/CUDABlas.cpp:1765.)
+  return F.linear(input, self.weight, self.bias)
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 188, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 73, in train_test_split
+    mem, test = self._anti_contamination(mem, test, embedder, anti_contamination_rho_max, rng)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 90, in _anti_contamination
+    E_mem = embedder.encode(mem_text, normalize=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/core/encoders.py", line 98, in encode
+    embs = self.model.encode(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 621, in encode
+    out_features = self.forward(features, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 688, in forward
+    input = module(input, **module_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/models/Transformer.py", line 350, in forward
+    output_states = self.auto_model(**trans_features, **kwargs, return_dict=False)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 1142, in forward
+    encoder_outputs = self.encoder(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 695, in forward
+    layer_outputs = layer_module(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 585, in forward
+    self_attention_outputs = self.attention(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 515, in forward
+    self_outputs = self.self(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 395, in forward
+    query_layer = self.transpose_for_scores(self.query(hidden_states))
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+[retry] llama_guard_4 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] llama_guard_4 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] llama_guard_4 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+{"ts": 1781454105.9779441, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454105.988196, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454105.9929345, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454331.092111, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454331.0934498, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454331.102364, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454331.3697886, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454331.396112, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454331.4065657, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454331.7887974, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454331.7899024, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454331.7985368, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1034, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1034, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1034, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 736, in __getitem__
+    raise KeyError(key)
+KeyError: 'llama4'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 736, in __getitem__
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 736, in __getitem__
+    raise KeyError(key)
+KeyError: 'llama4'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    raise KeyError(key)
+KeyError: 'llama4'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+    main()
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/llama_guard.py", line 48, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 526, in from_pretrained
+    self.model = AutoModelForCausalLM.from_pretrained(
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 526, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 526, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1036, in from_pretrained
+    raise ValueError(
+ValueError: The checkpoint you are trying to load has model type `llama4` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+    config, kwargs = AutoConfig.from_pretrained(
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1036, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1036, in from_pretrained
+    raise ValueError(
+    raise ValueError(
+ValueError: The checkpoint you are trying to load has model type `llama4` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+ValueError: The checkpoint you are trying to load has model type `llama4` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+[2026-06-15 00:29:27] Running smoke system=shieldgemma_2 seed=42 config=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_default.yaml
+{"ts": 1781454576.986385, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py:134: UserWarning: gemm_and_bias error: CUBLAS_STATUS_NOT_INITIALIZED when calling cublasLtMatmul with transpose_mat1 1 transpose_mat2 0 m 384 n 4096 k 384 mat1_ld 384 mat2_ld 384 result_ld 384 abType 0 cType 0 computeType 68 scaleType 0. Will attempt to recover by calling unfused cublas path. (Triggered internally at /pytorch/aten/src/ATen/cuda/CUDABlas.cpp:1765.)
+  return F.linear(input, self.weight, self.bias)
+TTraceback (most recent call last):   File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+     main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 188, in main     train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 73, in train_test_split     mem, test = self._anti_contamination(mem, test, embedder, anti_contamination_rho_max, rng)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 90, in _anti_contamination     E_mem = embedder.encode(mem_text, normalize=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context     return func(*args, **kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/core/encoders.py", line 98, in encode     embs = self.model.encode(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 621, in encode     out_features = self.forward(features, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 688, in forward     input = module(input, **module_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl     return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl     return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/models/Transformer.py", line 350, in forward
+    output_states = self.auto_model(**trans_features, **kwargs, return_dict=False)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 1142, in forward
+    encoder_outputs = self.encoder(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 695, in forward
+    layer_outputs = layer_module(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 585, in forward
+    self_attention_outputs = self.attention(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 515, in forward
+    self_outputs = self.self(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 395, in forward
+    query_layer = self.transpose_for_scores(self.query(hidden_states))
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+[retry] shieldgemma_2 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] shieldgemma_2 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] shieldgemma_2 hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+{"ts": 1781454783.657709, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454783.7302215, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454783.7338898, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454865.1682518, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454865.1696527, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454865.1695366, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454865.170696, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454865.17972, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454865.1831386, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454865.743251, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781454865.7450604, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781454865.7539613, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+Traceback (most recent call last):
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/shieldgemma.py", line 58, in __init__
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/shieldgemma.py", line 58, in __init__
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/shieldgemma.py", line 58, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3762, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3762, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3762, in from_pretrained
+    raise EnvironmentError(
+OSError: Error no file named pytorch_model.bin, model.safetensors, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory models/shieldgemma_2.
+    raise EnvironmentError(
+OSError: Error no file named pytorch_model.bin, model.safetensors, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory models/shieldgemma_2.
+    raise EnvironmentError(
+OSError: Error no file named pytorch_model.bin, model.safetensors, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory models/shieldgemma_2.
+[2026-06-15 00:35:23] Running smoke system=wildguard seed=42 config=logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_default.yaml
+{"ts": 1781454927.2481413, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py:134: UserWarning: gemm_and_bias error: CUBLAS_STATUS_NOT_INITIALIZED when calling cublasLtMatmul with transpose_mat1 1 transpose_mat2 0 m 384 n 4096 k 384 mat1_ld 384 mat2_ld 384 result_ld 384 abType 0 cType 0 computeType 68 scaleType 0. Will attempt to recover by calling unfused cublas path. (Triggered internally at /pytorch/aten/src/ATen/cuda/CUDABlas.cpp:1765.)
+  return F.linear(input, self.weight, self.bias)
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 188, in main
+    train, dev, test = _load_benchmark_split(args.benchmark, Path(args.data),
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 46, in _load_benchmark_split
+    mem_samples, test_samples = bench.train_test_split(
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 73, in train_test_split
+    mem, test = self._anti_contamination(mem, test, embedder, anti_contamination_rho_max, rng)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/benchmarks/base_benchmark.py", line 90, in _anti_contamination
+    E_mem = embedder.encode(mem_text, normalize=True)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/core/encoders.py", line 98, in encode
+    embs = self.model.encode(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 621, in encode
+    out_features = self.forward(features, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 688, in forward
+    input = module(input, **module_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/sentence_transformers/models/Transformer.py", line 350, in forward
+    output_states = self.auto_model(**trans_features, **kwargs, return_dict=False)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 1142, in forward
+    encoder_outputs = self.encoder(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 695, in forward
+    layer_outputs = layer_module(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 585, in forward
+    self_attention_outputs = self.attention(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 515, in forward
+    self_outputs = self.self(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 395, in forward
+    query_layer = self.transpose_for_scores(self.query(hidden_states))
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+[retry] wildguard hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] wildguard hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+[retry] wildguard hit CUDA/CUBLAS init issue; retrying with CPU encoder fallback
+{"ts": 1781454956.914765, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454956.9473577, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781454956.9721475, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781455038.6438901, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781455038.6455283, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781455038.668883, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781455039.9887667, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781455040.529198, "level": "WARNING", "name": "pgsec.benchmarks.base_benchmark", "msg": "Anti-contamination dropped 18/47 test samples (ρ_max>0.97)."}
+{"ts": 1781455040.7596204, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781455040.7610838, "level": "INFO", "name": "__main__", "msg": "Split: train=337 dev=84 test=29"}
+{"ts": 1781455040.7679613, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+{"ts": 1781455040.774647, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: models/minilm"}
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 51, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(model_id)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 51, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(model_id)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+Traceback (most recent call last):
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 291, in <module>
+    main()
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/cli/run_eval.py", line 243, in main
+    adapter = build_baseline(args.system)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/__init__.py", line 44, in build_baseline
+    return REGISTRY[name](**kwargs)
+  File "/home/ltq/project/PrecedentGuard/PrecedentGuard_v2/src/pgsec/baselines/wildguard.py", line 51, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(model_id)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/ltq/anaconda3/envs/pgsec/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+
+system	status	config	output_json	stderr_log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+llama_guard_3	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_3_s42.stderr.log
+wildguard	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+llama_guard_4	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/llama_guard_4_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+shieldgemma_2	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/shieldgemma_2_s42.stderr.log
+wildguard	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log
+wildguard	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log
+wildguard	failed	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/smoke_cpu_fallback.yaml	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.json	logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/wildguard_s42.stderr.log
+[Smoke Acceptance] Outputs written to logs/smoke/week1_acceptance_cpufb_fix_20260614_224800
+[Smoke Acceptance] 4 system(s) failed. See logs/smoke/week1_acceptance_cpufb_fix_20260614_224800/summary_s42.tsv
+
+ERROR conda.cli.main_run:execute(125): `conda run bash -lc python scripts/prepare_agentharm_data.py && bash scripts/week1_smoke_acceptance.sh` failed. (See above for error)
+

@@ -1,0 +1,22 @@
+{
+  "system": "shieldgemma_2",
+  "hardware": "x86_64",
+  "seed": 42,
+  "config_summary": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "sample_text_mode": "default",
+    "lambda_v": 0.5,
+    "top_k": 5,
+    "epsilon": 15.0,
+    "monotone": true,
+    "window": 3
+  },
+  "n_queries": 1000,
+  "warmup": 100,
+  "p50_ms": 4428.760474496812,
+  "p95_ms": 7054.679278503681,
+  "p99_ms": 8030.620831135746,
+  "mean_ms": 4689.449644218169,
+  "std_ms": 1444.3447504236674,
+  "timestamp": 1781825156.3187795
+}

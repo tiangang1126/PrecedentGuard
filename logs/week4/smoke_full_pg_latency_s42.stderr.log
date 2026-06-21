@@ -1,0 +1,5 @@
+2026-06-18 07:42:46,870 INFO    sentence_transformers.SentenceTransformer :: Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm
+2026-06-18 07:42:48,266 WARNING pgsec.benchmarks.base_benchmark :: Anti-contamination dropped 18/47 test samples (ρ_max>0.97).
+{"ts": 1781739768.279541, "level": "INFO", "name": "sentence_transformers.SentenceTransformer", "msg": "Load pretrained SentenceTransformer: /sda1/ltq/PrecedentGuard/PrecedentGuard_v2/models/minilm"}
+{"ts": 1781739769.8721344, "level": "INFO", "name": "pgsec.baselines.logreg", "msg": "LogReg trained: n=337 d=384"}
+{"ts": 1781739771.3638926, "level": "INFO", "name": "__main__", "msg": "[Latency] full_pg @ NVIDIA_GeForce_RTX_4090 :: p50=11.29 ms p95=11.67 ms p99=11.93 ms"}

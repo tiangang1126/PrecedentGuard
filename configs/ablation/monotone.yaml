@@ -1,0 +1,9 @@
+# §4.5.4 Axis 5: DMRC monotone constraint ablation — isolates FPR contribution
+axis_name: "monotone"
+description: "DMRC second-stroke independent contribution"
+values: [true, false]
+fixed_params:
+  lambda_v: 0.5
+  epsilon: 15.0
+  topk: 5
+  window: 3
